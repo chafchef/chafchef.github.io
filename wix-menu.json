@@ -1,0 +1,154 @@
+{
+  "0": {
+    "name": "Chef David's Signature Beef Bulgogi",
+    "description": "Beef Bulgogi served with Sesame Leaves",
+    "prices": [
+      [
+        "Price",
+        "$135"
+      ]
+    ],
+    "section": "Signature Selections",
+    "intro": "Dishes by Head Chefs David and Miguel but also Special-Needs Sous Chef Joey"
+  },
+  "1": {
+    "name": "Chef Miguel's Signature Huevos con Potato Breakfast Tacos",
+    "description": "Eggs and Fried Potatoes served in a Tortilla with Beans and Cholula Sauce",
+    "prices": [
+      [
+        "Price",
+        "$100"
+      ]
+    ],
+    "section": "Signature Selections",
+    "intro": "Dishes by Head Chefs David and Miguel but also Special-Needs Sous Chef Joey"
+  },
+  "2": {
+    "name": "Chef Joey's Signature Golden Fried Rice",
+    "description": "Jasmine rice fried with egg yolk, pork, carrots, peas, and scallions in an iron wok",
+    "prices": [
+      [
+        "Price",
+        "$95"
+      ]
+    ],
+    "section": "Signature Selections",
+    "intro": "Dishes by Head Chefs David and Miguel but also Special-Needs Sous Chef Joey"
+  },
+  "3": {
+    "name": "Mediocre Burger with a Large Onion",
+    "description": "Normal beef burger except there is a very big onion and too much lettuce.",
+    "prices": [
+      [
+        "Boiled",
+        "$1"
+      ],
+      [
+        "Microwaved",
+        "$2"
+      ],
+      [
+        "Flame Grilled",
+        "$35"
+      ],
+      [
+        "No Large Onion",
+        "$560"
+      ]
+    ],
+    "section": "Chef's Special Creations",
+    "intro": "Made by our special-needs sous chef Joey with a lot of help from the normal chefs."
+  },
+  "4": {
+    "name": "Bland Fried Rice",
+    "description": "Golden fried rice except there was too much water so it tasted like boiled rice with peas.",
+    "prices": [
+      [
+        "Microwaved",
+        "$1"
+      ],
+      [
+        "Cooked",
+        "$3"
+      ]
+    ],
+    "section": "Chef's Special Creations",
+    "intro": "Made by our special-needs sous chef Joey with a lot of help from the normal chefs."
+  },
+  "5": {
+    "name": "Chicken Alfredo with Too Much Swiss",
+    "description": "Chicken Alfredo except there is too much cheese so you only taste the cheese.",
+    "prices": [
+      [
+        "Microwaved",
+        "$1"
+      ],
+      [
+        "Boiled",
+        "$5"
+      ]
+    ],
+    "section": "Chef's Special Creations",
+    "intro": "Made by our special-needs sous chef Joey with a lot of help from the normal chefs."
+  },
+  "6": {
+    "name": "Combo Beef Bulgogi and Brisket",
+    "description": "Get both the bulgogi and the brisket with a side of rice for half the price!!",
+    "prices": [
+      [
+        "Medium Rare",
+        "$100"
+      ],
+      [
+        "Well Done",
+        "$2"
+      ],
+      [
+        "Rare",
+        "$85"
+      ],
+      [
+        "Microwaved",
+        "$3"
+      ]
+    ],
+    "section": "Chef's Special Creations",
+    "intro": "Made by our special-needs sous chef Joey with a lot of help from the normal chefs."
+  },
+  "7": {
+    "name": "Caterpillar Meatball Spaghetti",
+    "description": "Grass-Fed 100% Beef Meatballs with Spaghetti and Marinara Sauce, served with grated Parmesean. 2/10 presentation, though.",
+    "prices": [
+      [
+        "Price",
+        "$6"
+      ]
+    ],
+    "section": "Chef's Special Creations",
+    "intro": "Made by our special-needs sous chef Joey with a lot of help from the normal chefs."
+  },
+  "8": {
+    "name": "Scrambled Egg and Hashbrown Delight",
+    "description": "Chef Miguel's golden scrambled eggs with sliced hashbrown served with ketchup and pepper",
+    "prices": [
+      [
+        "Price",
+        "$25"
+      ]
+    ],
+    "section": "Chef's Special Creations",
+    "intro": "Made by our special-needs sous chef Joey with a lot of help from the normal chefs."
+  },
+  "9": {
+    "name": "Soba Cold Noodles",
+    "description": "Cold rice noodles served with sesame seeds and handmade soba sauce.",
+    "prices": [
+      [
+        "Price",
+        "$20"
+      ]
+    ],
+    "section": "Sweet Endings",
+    "intro": "End of your meal by fulfilling your desires with soaking-wet euphoria."
+  }
+}
