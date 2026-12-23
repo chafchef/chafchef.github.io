@@ -45,6 +45,7 @@ dialog::backdrop{background:#051422be}
 article{padding:20px}
 article img{width:100%;object-fit:contain;max-height:56vh}
 article button{position:absolute;right:28px;top:28px}
+#experiences article > button[aria-label="Close"]{z-index:1}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:800px){
 .mobile{display:flex;margin-left:14px}
