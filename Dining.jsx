@@ -1,6 +1,7 @@
 import React,{useEffect,useRef,useState} from 'react'
 import {ArrowUpRight,ArrowRight,ArrowLeft,ArrowDown,X} from 'lucide-react'
 import {menu_items,disclaimer} from './menu.json'
+import lighting from './menuLighting.json'
 import wix from './wix-menu.json'
 
 const courses=Object.groupBy(menu_items,item=>item.section)
@@ -9,6 +10,29 @@ const intros=Object.fromEntries([0,3,9].map(i=>[wix[i].section,wix[i].intro]))
 const money=value=>'$'+value.toLocaleString('en-US')
 const url=(path,small=false)=>'./'+path+(small?'.small.webp':'.webp')
 
+// Lift midtones in sRGB while keeping black and white fixed.
+const curves={
+ light:'0 .157 .30 .432 .557 .674 .787 .896 1',
+ medium:'0 .19 .35 .495 .62 .73 .83 .92 1',
+ strong:'0 .23 .41 .56 .69 .79 .87 .94 1'
+}
+function MenuLighting(){
+ return <svg width="0" height="0" style={{position:'absolute'}} aria-hidden="true">
+  <defs>{Object.entries(curves).map(([name,values])=>
+   <filter key={name} id={'menu-'+name} colorInterpolationFilters="sRGB">
+    <feComponentTransfer>
+     <feFuncR type="table" tableValues={values}/>
+     <feFuncG type="table" tableValues={values}/>
+     <feFuncB type="table" tableValues={values}/>
+    </feComponentTransfer>
+   </filter>
+  )}</defs>
+ </svg>
+}
+function tone(path){
+ return lighting[path]?{'--menu-light':'url(#menu-'+lighting[path]+')'}:undefined
+}
+
 function Gallery({variant,title}){
  const [photo,setPhoto]=useState(variant.hero_image)
  const images=variant.gallery_images
@@ -16,7 +40,7 @@ function Gallery({variant,title}){
  const index=images.indexOf(photo)
  const move=step=>setPhoto(images[(index+step+images.length)%images.length])
  return <>
-  <img className="dish-photo" src={url(photo)} alt={title+' · '+variant.label}/>
+  <img style={tone(photo)} className="dish-photo" src={url(photo)} alt={title+' · '+variant.label}/>
   {images.length>1&&<div className="gallery-controls">
    <button aria-label="Previous photo" onClick={()=>move(-1)}><ArrowLeft/></button>
    <span aria-live="polite">{index+1} / {images.length}</span>
@@ -66,6 +90,7 @@ export default function Dining({drinks=false}){
  const [dish,select]=useState(null)
  const all=expanded.length===groups.length
  return <section id="experiences" className="panel">
+  <MenuLighting/>
   <small>{drinks?'From the bar':'From the kitchen'}</small>
   <div className="row"><h2>{drinks?'Beverages':'Experiences'}</h2>
    {drinks?<a className="line" href="#experiences">Explore experiences <ArrowRight size={18}/></a>:
@@ -85,7 +110,7 @@ export default function Dining({drinks=false}){
     <div id={'course-'+i} hidden={!open}>
      {open&&<div className="grid">{courses[title].map(item=>
       <button className="card" key={item.item_id} onClick={()=>select(item)}>
-       <img loading="lazy" src={url(item.hero_image,true)} alt=""
+       <img style={tone(item.hero_image)} loading="lazy" src={url(item.hero_image,true)} alt=""
         srcSet={url(item.hero_image,true)+' 1x, '+url(item.hero_image)+' 2x'}/>
        <span>{item.display_title}<ArrowUpRight size={21}/></span>
        {item.default_variant_id==='regular-flan'&&<div className="caption">Pictured: Special Chocoflan</div>}

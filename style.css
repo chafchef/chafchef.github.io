@@ -30,7 +30,8 @@ h2{font-size:clamp(60px,7vw,110px);margin:10px 0 30px;line-height:1.1}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 2vw}
 .card{display:block;text-align:left}
 .grid img{width:100%;aspect-ratio:1.14;object-fit:cover;border-radius:5px;transition:filter .2s}
-.card:hover img{filter:brightness(.85)}
+#experiences .card img,.dish-photo{filter:var(--menu-light,none)}
+#experiences .card:hover img{filter:var(--menu-light,) brightness(.85)}
 .card span,h3{font:clamp(27px,2.5vw,44px) var(--serif);margin-top:12px}
 svg{flex-shrink:0}
 #team{background:var(--ink);color:var(--paper)}
