@@ -6,7 +6,7 @@ import wix from './wix-menu.json'
 
 const courses=Object.groupBy(menu_items,item=>item.section)
 const food=Object.keys(courses).filter(name=>name!=='Beverages')
-const intros=Object.fromEntries([0,3,9].map(i=>[wix[i].section,wix[i].intro]))
+const intros=Object.fromEntries([0,9].map(i=>[wix[i].section,wix[i].intro]))
 const money=value=>'$'+value.toLocaleString('en-US')
 const url=(path,small=false)=>'./'+path+(small?'.small.webp':'.webp')
 
@@ -88,6 +88,12 @@ export default function Dining({drinks=false}){
  const groups=drinks?['Beverages']:food
  const [expanded,setExpanded]=useState([groups[0]])
  const [dish,select]=useState(null)
+ function jumpTo(title,index){
+  setExpanded(current=>current.includes(title)?current:[...current,title])
+  const heading=document.getElementById('heading-'+index)
+  heading.focus({preventScroll:true})
+  heading.scrollIntoView({block:'start'})
+ }
  const all=expanded.length===groups.length
  return <section id="experiences" className="panel">
   <MenuLighting/>
@@ -101,8 +107,17 @@ export default function Dining({drinks=false}){
   {!drinks&&<p className="menu-note">Deluxe Premium Tasting Menu · Served on an irregular basis.</p>}
   {groups.map((title,i)=>{
    const open=expanded.includes(title)
-   return <section className="course" key={title}>
-    {!drinks&&<h3><button aria-expanded={open} aria-controls={'course-'+i}
+   return <React.Fragment key={title}>
+   {i===1&&!drinks&&<div className="category-links" role="navigation" aria-label="Food categories">
+    <small id="category-index" tabIndex={-1}>Browse by category</small>
+    <div>{groups.slice(1).map((name,index)=>
+     <button key={name} aria-controls={'course-'+(index+1)} onClick={()=>jumpTo(name,index+1)}>
+      {name}<ArrowDown size={15} aria-hidden="true"/>
+     </button>
+    )}</div>
+   </div>}
+   <section className="course">
+    {!drinks&&<h3><button id={'heading-'+i} aria-expanded={open} aria-controls={'course-'+i}
      onClick={()=>setExpanded(open?expanded.filter(n=>n!==title):[...expanded,title])}>
      {title}<ArrowDown size={23} aria-hidden="true"/>
     </button></h3>}
@@ -115,8 +130,14 @@ export default function Dining({drinks=false}){
        <span>{item.display_title}<ArrowUpRight size={21}/></span>
        {item.default_variant_id==='regular-flan'&&<div className="caption">Pictured: Special Chocoflan</div>}
       </button>)}</div>}
+     {open&&i>0&&!drinks&&<button className="line category-back" onClick={()=>{
+      const index=document.getElementById('category-index')
+      index.focus({preventScroll:true})
+      index.scrollIntoView()
+     }}>Back to categories <ArrowDown size={15} aria-hidden="true"/></button>}
     </div>
    </section>
+   </React.Fragment>
   })}
   <p className="caption">{disclaimer}</p>
   {dish&&<Details item={dish} close={()=>select(null)}/>}
