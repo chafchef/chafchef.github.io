@@ -173,3 +173,17 @@ footer{flex-direction:column;text-align:center}
  nav.open a{padding:13px 0;border-top:1px solid #09233b26}
  .video-grid{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Frame only drink thumbnails. Keep the full gallery photos unchanged. */
+.cocktail-frame{background:#09233b09;border-radius:5px;overflow:hidden}
+#experiences .cocktail-frame img{
+ width:100%;aspect-ratio:1.14;object-fit:contain;background:none;
+ transform:translate(var(--x,0%),var(--y,0%)) scale(var(--zoom,1));
+}
+.cocktail-frame{clip-path:inset(0 11.4% round 5px)}
+[data-drink="crimson-sunset"]{--zoom:1.95;--x:12%;--y:-43%}
+[data-drink="green-hawaiian"]{--zoom:1.36;--y:-10%}
+[data-drink="the-nocturne"]{--zoom:1.41;--y:-3%}
+[data-drink="liquid-jade"]{--zoom:1.5;--y:-6%}
+[data-drink="the-mistake"]{--zoom:1.06}
+[data-drink="the-sinking-dutchman"]{--zoom:1.04;--y:-2%}

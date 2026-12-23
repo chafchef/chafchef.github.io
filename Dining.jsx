@@ -125,8 +125,9 @@ export default function Dining({drinks=false}){
     <div id={'course-'+i} hidden={!open}>
      {open&&<div className="grid">{courses[title].map(item=>
       <button className="card" key={item.item_id} onClick={()=>select(item)}>
-       <img style={tone(item.hero_image)} loading="lazy" src={url(item.hero_image,true)} alt=""
-        srcSet={url(item.hero_image,true)+' 1x, '+url(item.hero_image)+' 2x'}/>
+       <div className={drinks?"cocktail-frame":undefined} data-drink={drinks?item.item_id:undefined}>
+       <img style={tone(item.hero_image)} loading="lazy" src={url(item.hero_image,!drinks)} alt=""
+        srcSet={drinks?undefined:url(item.hero_image,!drinks)+' 1x, '+url(item.hero_image)+' 2x'}/></div>
        <span>{item.display_title}<ArrowUpRight size={21}/></span>
        {item.default_variant_id==='regular-flan'&&<div className="caption">Pictured: Special Chocoflan</div>}
       </button>)}</div>}
