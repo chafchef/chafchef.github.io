@@ -114,6 +114,7 @@ function App(){
  <div className="socials">
   <a className="pill" href="https://www.tiktok.com/@chaffinchef" target="_blank" rel="noopener noreferrer">TikTok <ArrowUpRight size={16}/></a>
   <a className="pill" href="https://www.instagram.com/chaf_chef/" target="_blank" rel="noopener noreferrer">Instagram <ArrowUpRight size={16}/></a>
+  <a className="pill" href="https://www.linkedin.com/in/chaffin-chef-65b994380/" target="_blank" rel="noopener noreferrer">LinkedIn <ArrowUpRight size={16}/></a>
  </div>
  <span>A dorm room cooking project · No orders or reservations</span><a href={'mailto:'+email}>{email}</a></footer></>
 }
