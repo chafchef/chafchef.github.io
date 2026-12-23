@@ -20,7 +20,7 @@ function Hero(){
   <div className="intro">
    <small>Nashville, TN &nbsp; / &nbsp; Est. 2024</small>
    <h1>This is Chaf <i>Chef</i>.</h1>
-   <p>Four friends. One dorm room kitchen.<br/>Dinner is served on an irregular basis.</p>
+   <p>A highly exclusive dining experience.<br/>Dinner is served on an irregular basis.</p>
    <a className="pill" href="#experiences">Explore experiences <ArrowDown size={18}/></a>
   </div>
   <div className="controls"><span aria-live="polite">0{index+1} &nbsp; / &nbsp; 04　 {title}</span>
