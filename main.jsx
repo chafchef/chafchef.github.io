@@ -19,7 +19,7 @@ function Hero(){
   <img key={id} src={photo(id)} alt={title}/>
   <div className="intro">
    <small>Nashville, TN &nbsp; / &nbsp; Est. 2024</small>
-   <h1>Chaf <i>Chef</i></h1>
+   <h1>This is Chaf <i>Chef</i>.</h1>
    <p>Four friends. One dorm room kitchen.<br/>Dinner is served on an irregular basis.</p>
    <a className="pill" href="#experiences">Explore experiences <ArrowDown size={18}/></a>
   </div>
