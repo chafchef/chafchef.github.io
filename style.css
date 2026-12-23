@@ -154,3 +154,22 @@ footer{flex-direction:column;text-align:center}
 .category-back svg{transform:rotate(180deg)}
 #category-index,.course h3 button{scroll-margin-top:24px}
 @media(max-width:600px){.category-links>div{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px}.category-links button{font-size:14px;justify-content:space-between}.category-links svg{flex:none}}
+
+.socials{display:flex;gap:10px}
+.socials .pill{font-size:14px;padding:12px 16px;gap:8px}
+.videos h1{font-size:clamp(48px,7vw,110px);margin:12px 0 36px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 3vw}
+.video-grid iframe{display:block;border:0;border-radius:5px;width:100%;aspect-ratio:16/9;background:var(--ink)}
+.video-grid h2{font-size:clamp(34px,3vw,50px);margin:18px 0 8px}
+.video-grid .line{display:inline-flex;font-size:14px}
+@media(min-width:801px) and (max-width:1140px){
+ nav{gap:1.5vw;font-size:14px}
+ header .brand{font-size:27px;gap:5px}
+ header .brand img{width:38px}
+ header{padding-inline:3%}
+}
+@media(max-width:800px){
+ nav.open{align-items:stretch;flex-direction:column;padding:8px 6% 18px;font-size:16px;gap:0}
+ nav.open a{padding:13px 0;border-top:1px solid #09233b26}
+ .video-grid{grid-template-columns:minmax(0,1fr)}
+}

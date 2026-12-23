@@ -64,6 +64,27 @@ function Chefs(){
   </dialog>
  </>
 }
+function Videos(){
+ const videos=[
+  {title:'Chef David Cooks',id:'IVPpK_fdHzc'},
+  {title:'Chef Miguel Cooks',id:'9XCLR-uivhY'}
+ ]
+ return <section className="panel videos">
+  <small>From the kitchen</small>
+  <h1>Cooking <i>Videos</i></h1>
+  <div className="video-grid">
+   {videos.map(({title,id})=><section key={id}>
+    <iframe title={title} src={'https://www.youtube-nocookie.com/embed/'+id}
+     referrerPolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen/>
+    <h2>{title}</h2>
+    <a className="line" href={'https://www.youtube.com/watch?v='+id} target="_blank" rel="noopener">
+     Watch on YouTube <ArrowUpRight size={16}/>
+    </a>
+   </section>)}
+  </div>
+ </section>
+}
+
 function App(){
  const [route,routeTo]=useState(location.hash)
  const [open,toggle]=useState(false)
@@ -81,15 +102,20 @@ function App(){
  const brand=<a className="brand" href="#home"><img src={photo(28)} alt=""/>Chaf Chef</a>
  return <>
  <header onClick={e=>{if(e.target.closest('a'))toggle(false)}}>{brand}
- <nav className={open?'open':''}><a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#beverages">Beverages</a><a href="#chefs">Our Chefs</a></nav>
+ <nav className={open?'open':''}><a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#beverages">Artisanal Elixirs</a><a href="#chefs">Our Chefs</a><a href="#videos">Videos</a></nav>
  <a className="pill" href="#contact">Contact us <ArrowUpRight size={17}/></a>
  <button className="mobile" aria-label="Menu" aria-expanded={open} onClick={()=>toggle(!open)}>{open?<X/>:<Menu/>}</button></header>
- <main>{route==='#beverages'?<Dining drinks/>:route.split('/')[0]==='#chefs'?<Chefs/>:contact?<Contact email={email}/>:
+ <main>{route==='#videos'?<Videos/>:route==='#beverages'?<Dining drinks/>:route.split('/')[0]==='#chefs'?<Chefs/>:contact?<Contact email={email}/>:
  <><Hero/><Dining/>
  <section id="team" className="panel"><small>The people behind the plates</small><h2>Our <i>Chefs</i></h2>
  <p>Chaf Chef started in a dorm at Chaffin Place in 2024. Three kitchens later, we’ve gained roughly one countertop and kept the same four friends.</p>
  <a className="line" href="#chefs">Meet the four Chefs <ArrowRight size={18}/></a></section></>}</main>
- <footer>{brand}<span>A dorm room cooking project · No orders or reservations</span><a href={'mailto:'+email}>{email}</a></footer></>
+ <footer>{brand}
+ <div className="socials">
+  <a className="pill" href="https://www.tiktok.com/@chaffinchef" target="_blank" rel="noopener noreferrer">TikTok <ArrowUpRight size={16}/></a>
+  <a className="pill" href="https://www.instagram.com/chaf_chef/" target="_blank" rel="noopener noreferrer">Instagram <ArrowUpRight size={16}/></a>
+ </div>
+ <span>A dorm room cooking project · No orders or reservations</span><a href={'mailto:'+email}>{email}</a></footer></>
 }
 createRoot(document.getElementById('root')).render(<App/>)
 

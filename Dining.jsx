@@ -5,7 +5,7 @@ import lighting from './menuLighting.json'
 import wix from './wix-menu.json'
 
 const courses=Object.groupBy(menu_items,item=>item.section)
-const food=Object.keys(courses).filter(name=>name!=='Beverages')
+const food=Object.keys(courses).filter(name=>name!=='Artisanal Elixirs')
 const intros=Object.fromEntries([0,9].map(i=>[wix[i].section,wix[i].intro]))
 const money=value=>'$'+value.toLocaleString('en-US')
 const url=(path,small=false)=>'./'+path+(small?'.small.webp':'.webp')
@@ -85,7 +85,7 @@ function Details({item,close}){
 }
 
 export default function Dining({drinks=false}){
- const groups=drinks?['Beverages']:food
+ const groups=drinks?['Artisanal Elixirs']:food
  const [expanded,setExpanded]=useState([groups[0]])
  const [dish,select]=useState(null)
  function jumpTo(title,index){
@@ -98,7 +98,7 @@ export default function Dining({drinks=false}){
  return <section id="experiences" className="panel">
   <MenuLighting/>
   <small>{drinks?'From the bar':'From the kitchen'}</small>
-  <div className="row"><h2>{drinks?'Beverages':'Experiences'}</h2>
+  <div className="row"><h2>{drinks?'Artisanal Elixirs':'Experiences'}</h2>
    {drinks?<a className="line" href="#experiences">Explore experiences <ArrowRight size={18}/></a>:
     <button className="line" aria-expanded={all} onClick={()=>setExpanded(all?[]:groups)}>
      {all?'Show less':'View all dishes'} <ArrowDown size={18}/>
