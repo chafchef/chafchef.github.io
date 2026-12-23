@@ -2,210 +2,6 @@
   "disclaimer": "Chaf Chef is a fictional concept created for entertainment. No items are actually offered for purchase.",
   "menu_items": [
     {
-      "item_id": "chef-david-s-signature-beef-bulgogi",
-      "page": "experiences",
-      "section": "Signature Selections",
-      "display_title": "Chef David's Signature Beef Bulgogi",
-      "instagram_subtitle": "Beef Bulgolgi & Dumplings",
-      "description": "Beef Bulgogi served with Sesame Leaves",
-      "is_original_website_entry": true,
-      "source_post_ids": [
-        "006"
-      ],
-      "date_records": [
-        {
-          "post_id": "006",
-          "instagram_post_date_or_range": "2024-09-29",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null
-        }
-      ],
-      "hero_image": "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png",
-      "gallery_images": [
-        "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__01_IMG_2072.png",
-        "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png"
-      ],
-      "variants": [
-        {
-          "variant_id": "standard",
-          "label": "Standard",
-          "price_usd": 135,
-          "description": null,
-          "source_post_ids": [
-            "006"
-          ],
-          "official_instagram_name": "Beef Bulgolgi & Dumplings",
-          "instagram_post_date_or_range": "2024-09-29",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png",
-          "gallery_images": [
-            "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__01_IMG_2072.png",
-            "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png"
-          ]
-        }
-      ],
-      "default_variant_id": "standard",
-      "customizations": []
-    },
-    {
-      "item_id": "chef-joey-s-signature-golden-fried-rice",
-      "page": "experiences",
-      "section": "Signature Selections",
-      "display_title": "Chef Joey's Signature Golden Fried Rice",
-      "instagram_subtitle": "Golden Fried Rice",
-      "description": "Jasmine rice fried with egg yolk, pork, carrots, peas, and scallions in an iron wok",
-      "is_original_website_entry": true,
-      "source_post_ids": [
-        "010"
-      ],
-      "date_records": [
-        {
-          "post_id": "010",
-          "instagram_post_date_or_range": "2024-10-05",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null
-        }
-      ],
-      "hero_image": "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
-      "gallery_images": [
-        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
-        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__02_IMG_2079.png",
-        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__03_IMG_2080.png",
-        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__04_IMG_2081.png",
-        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__05_IMG_2082.png"
-      ],
-      "variants": [
-        {
-          "variant_id": "standard",
-          "label": "Standard",
-          "price_usd": 95,
-          "description": null,
-          "source_post_ids": [
-            "010"
-          ],
-          "official_instagram_name": "Golden Fried Rice",
-          "instagram_post_date_or_range": "2024-10-05",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
-          "gallery_images": [
-            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
-            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__02_IMG_2079.png",
-            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__03_IMG_2080.png",
-            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__04_IMG_2081.png",
-            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__05_IMG_2082.png"
-          ]
-        }
-      ],
-      "default_variant_id": "standard",
-      "customizations": []
-    },
-    {
-      "item_id": "chef-miguel-s-signature-huevos-con-potato-breakfast-tacos",
-      "page": "experiences",
-      "section": "Signature Selections",
-      "display_title": "Chef Miguel's Signature Huevos con Potato Breakfast Tacos",
-      "instagram_subtitle": "Seared Tortilla Tacos Stuffed with Smoky Bacon, Crispy Potatoes, Seasoned Pinto Beans, and Melted Cheddar Bliss",
-      "description": "Eggs and fried potatoes served in a tortilla with smoky bacon, seasoned pinto beans, melted cheddar and Cholula sauce.",
-      "is_original_website_entry": true,
-      "source_post_ids": [
-        "023"
-      ],
-      "date_records": [
-        {
-          "post_id": "023",
-          "instagram_post_date_or_range": "2024-11-27",
-          "date_basis": "likely adjacent footer; verify",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null
-        }
-      ],
-      "hero_image": "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
-      "gallery_images": [
-        "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
-        "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__02_IMG_2111.png"
-      ],
-      "variants": [
-        {
-          "variant_id": "standard",
-          "label": "Standard",
-          "price_usd": 100,
-          "description": null,
-          "source_post_ids": [
-            "023"
-          ],
-          "official_instagram_name": "Seared Tortilla Tacos Stuffed with Smoky Bacon, Crispy Potatoes, Seasoned Pinto Beans, and Melted Cheddar Bliss",
-          "instagram_post_date_or_range": "2024-11-27",
-          "date_basis": "likely adjacent footer; verify",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
-          "gallery_images": [
-            "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
-            "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__02_IMG_2111.png"
-          ]
-        }
-      ],
-      "default_variant_id": "standard",
-      "customizations": []
-    },
-    {
-      "item_id": "caterpillar-meatball-spaghetti",
-      "page": "experiences",
-      "section": "Signature Selections",
-      "display_title": "Caterpillar Meatball Spaghetti",
-      "instagram_subtitle": "Al Dente Hand-Twirled Spaghetti and Juicy Artisan Meatballs Coated in Savory Parmesan Crumble with a Fragrant Blend of Classic Italian Herbs Served in a Richly Seasoned Velvety Marinara Sauce",
-      "description": "Grass-Fed 100% Beef Meatballs with Spaghetti and Marinara Sauce, served with grated Parmesean. 2/10 presentation, though.",
-      "is_original_website_entry": true,
-      "source_post_ids": [
-        "021"
-      ],
-      "date_records": [
-        {
-          "post_id": "021",
-          "instagram_post_date_or_range": "2024-11-24",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null
-        }
-      ],
-      "hero_image": "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
-      "gallery_images": [
-        "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
-        "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__02_IMG_2107.png",
-        "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__03_IMG_2108.png"
-      ],
-      "variants": [
-        {
-          "variant_id": "standard",
-          "label": "Standard",
-          "price_usd": 6,
-          "description": null,
-          "source_post_ids": [
-            "021"
-          ],
-          "official_instagram_name": "Al Dente Hand-Twirled Spaghetti and Juicy Artisan Meatballs Coated in Savory Parmesan Crumble with a Fragrant Blend of Classic Italian Herbs Served in a Richly Seasoned Velvety Marinara Sauce",
-          "instagram_post_date_or_range": "2024-11-24",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
-          "gallery_images": [
-            "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
-            "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__02_IMG_2107.png",
-            "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__03_IMG_2108.png"
-          ]
-        }
-      ],
-      "default_variant_id": "standard",
-      "customizations": []
-    },
-    {
       "item_id": "the-chaf-chef-chili-dog-collection",
       "page": "experiences",
       "section": "Signature Selections",
@@ -409,115 +205,266 @@
       ]
     },
     {
-      "item_id": "combo-beef-bulgogi-and-brisket",
+      "item_id": "chef-miguel-s-signature-huevos-con-potato-breakfast-tacos",
       "page": "experiences",
-      "section": "Meat & Poultry",
-      "display_title": "Combo Beef Bulgogi and Brisket",
-      "instagram_subtitle": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
-      "description": "Get both the bulgogi and the brisket with a side of rice for half the price!!",
+      "section": "Signature Selections",
+      "display_title": "Chef Miguel's Signature Huevos con Potato Breakfast Tacos",
+      "instagram_subtitle": "Seared Tortilla Tacos Stuffed with Smoky Bacon, Crispy Potatoes, Seasoned Pinto Beans, and Melted Cheddar Bliss",
+      "description": "Eggs and fried potatoes served in a tortilla with smoky bacon, seasoned pinto beans, melted cheddar and Cholula sauce.",
       "is_original_website_entry": true,
       "source_post_ids": [
-        "014"
+        "023"
       ],
       "date_records": [
         {
-          "post_id": "014",
-          "instagram_post_date_or_range": "2024-10-21",
+          "post_id": "023",
+          "instagram_post_date_or_range": "2024-11-27",
+          "date_basis": "likely adjacent footer; verify",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null
+        }
+      ],
+      "hero_image": "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
+      "gallery_images": [
+        "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
+        "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__02_IMG_2111.png"
+      ],
+      "variants": [
+        {
+          "variant_id": "standard",
+          "label": "Standard",
+          "price_usd": 100,
+          "description": null,
+          "source_post_ids": [
+            "023"
+          ],
+          "official_instagram_name": "Seared Tortilla Tacos Stuffed with Smoky Bacon, Crispy Potatoes, Seasoned Pinto Beans, and Melted Cheddar Bliss",
+          "instagram_post_date_or_range": "2024-11-27",
+          "date_basis": "likely adjacent footer; verify",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
+          "gallery_images": [
+            "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__01_IMG_2110.png",
+            "photos/023_bacon-potato-pinto-bean-breakfast-tacos/023_date-unconfirmed-2024-11-27_bacon-potato-pinto-bean-breakfast-tacos__02_IMG_2111.png"
+          ]
+        }
+      ],
+      "default_variant_id": "standard",
+      "customizations": []
+    },
+    {
+      "item_id": "caterpillar-meatball-spaghetti",
+      "page": "experiences",
+      "section": "Signature Selections",
+      "display_title": "Caterpillar Meatball Spaghetti",
+      "instagram_subtitle": "Al Dente Hand-Twirled Spaghetti and Juicy Artisan Meatballs Coated in Savory Parmesan Crumble with a Fragrant Blend of Classic Italian Herbs Served in a Richly Seasoned Velvety Marinara Sauce",
+      "description": "Grass-Fed 100% Beef Meatballs with Spaghetti and Marinara Sauce, served with grated Parmesean. 2/10 presentation, though.",
+      "is_original_website_entry": true,
+      "source_post_ids": [
+        "021"
+      ],
+      "date_records": [
+        {
+          "post_id": "021",
+          "instagram_post_date_or_range": "2024-11-24",
           "date_basis": "visible",
           "actual_cook_date": null,
           "actual_cook_date_basis": null
         }
       ],
-      "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+      "hero_image": "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
       "gallery_images": [
-        "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-        "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
-        "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
+        "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
+        "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__02_IMG_2107.png",
+        "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__03_IMG_2108.png"
       ],
       "variants": [
         {
-          "variant_id": "medium-rare",
-          "label": "Medium Rare",
-          "price_usd": 100,
+          "variant_id": "standard",
+          "label": "Standard",
+          "price_usd": 6,
           "description": null,
           "source_post_ids": [
-            "014"
+            "021"
           ],
-          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
-          "instagram_post_date_or_range": "2024-10-21",
+          "official_instagram_name": "Al Dente Hand-Twirled Spaghetti and Juicy Artisan Meatballs Coated in Savory Parmesan Crumble with a Fragrant Blend of Classic Italian Herbs Served in a Richly Seasoned Velvety Marinara Sauce",
+          "instagram_post_date_or_range": "2024-11-24",
           "date_basis": "visible",
           "actual_cook_date": null,
           "actual_cook_date_basis": null,
-          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+          "hero_image": "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
           "gallery_images": [
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
-          ]
-        },
-        {
-          "variant_id": "well-done",
-          "label": "Well Done",
-          "price_usd": 2,
-          "description": null,
-          "source_post_ids": [
-            "014"
-          ],
-          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
-          "instagram_post_date_or_range": "2024-10-21",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-          "gallery_images": [
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
-          ]
-        },
-        {
-          "variant_id": "rare",
-          "label": "Rare",
-          "price_usd": 85,
-          "description": null,
-          "source_post_ids": [
-            "014"
-          ],
-          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
-          "instagram_post_date_or_range": "2024-10-21",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-          "gallery_images": [
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
-          ]
-        },
-        {
-          "variant_id": "microwaved",
-          "label": "Microwaved",
-          "price_usd": 3,
-          "description": null,
-          "source_post_ids": [
-            "014"
-          ],
-          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
-          "instagram_post_date_or_range": "2024-10-21",
-          "date_basis": "visible",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-          "gallery_images": [
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
-            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
+            "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__01_IMG_2106.png",
+            "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__02_IMG_2107.png",
+            "photos/021_artisan-meatball-spaghetti/021_2024-11-24_artisan-meatball-spaghetti__03_IMG_2108.png"
           ]
         }
       ],
-      "default_variant_id": "medium-rare",
+      "default_variant_id": "standard",
       "customizations": []
+    },
+    {
+      "item_id": "chef-david-s-signature-beef-bulgogi",
+      "page": "experiences",
+      "section": "Signature Selections",
+      "display_title": "Chef David's Signature Beef Bulgogi",
+      "instagram_subtitle": "Beef Bulgolgi & Dumplings",
+      "description": "Beef Bulgogi served with Sesame Leaves",
+      "is_original_website_entry": true,
+      "source_post_ids": [
+        "006"
+      ],
+      "date_records": [
+        {
+          "post_id": "006",
+          "instagram_post_date_or_range": "2024-09-29",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null
+        }
+      ],
+      "hero_image": "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png",
+      "gallery_images": [
+        "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__01_IMG_2072.png",
+        "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png"
+      ],
+      "variants": [
+        {
+          "variant_id": "standard",
+          "label": "Standard",
+          "price_usd": 135,
+          "description": null,
+          "source_post_ids": [
+            "006"
+          ],
+          "official_instagram_name": "Beef Bulgolgi & Dumplings",
+          "instagram_post_date_or_range": "2024-09-29",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png",
+          "gallery_images": [
+            "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__01_IMG_2072.png",
+            "photos/006_beef-bulgogi-dumplings/006_2024-09-29_beef-bulgogi-dumplings__02_IMG_2073.png"
+          ]
+        }
+      ],
+      "default_variant_id": "standard",
+      "customizations": []
+    },
+    {
+      "item_id": "chef-joey-s-signature-golden-fried-rice",
+      "page": "experiences",
+      "section": "Signature Selections",
+      "display_title": "Chef Joey's Signature Golden Fried Rice",
+      "instagram_subtitle": "Golden Fried Rice",
+      "description": "Jasmine rice fried with egg yolk, pork, carrots, peas, and scallions in an iron wok",
+      "is_original_website_entry": true,
+      "source_post_ids": [
+        "010"
+      ],
+      "date_records": [
+        {
+          "post_id": "010",
+          "instagram_post_date_or_range": "2024-10-05",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null
+        }
+      ],
+      "hero_image": "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
+      "gallery_images": [
+        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
+        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__02_IMG_2079.png",
+        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__03_IMG_2080.png",
+        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__04_IMG_2081.png",
+        "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__05_IMG_2082.png"
+      ],
+      "variants": [
+        {
+          "variant_id": "standard",
+          "label": "Standard",
+          "price_usd": 95,
+          "description": null,
+          "source_post_ids": [
+            "010"
+          ],
+          "official_instagram_name": "Golden Fried Rice",
+          "instagram_post_date_or_range": "2024-10-05",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
+          "gallery_images": [
+            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__01_IMG_2078.png",
+            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__02_IMG_2079.png",
+            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__03_IMG_2080.png",
+            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__04_IMG_2081.png",
+            "photos/010_golden-fried-rice/010_2024-10-05_golden-fried-rice__05_IMG_2082.png"
+          ]
+        }
+      ],
+      "default_variant_id": "standard",
+      "customizations": []
+    },
+    {
+      "item_id": "korean-roasted-chicken-with-ssamjang",
+      "page": "experiences",
+      "section": "Meat & Poultry",
+      "display_title": "Korean Roasted Chicken with Ssamjang",
+      "instagram_subtitle": "Fire-Kissed Korean Roasted Chicken Wrapped in Fragrant Sesame Leaves with Bold and Savory Ssamjang",
+      "description": "Fire-kissed Korean chicken served with fragrant leaves and savory ssamjang. Guests may undertake the complex responsibility of wrapping it themselves.",
+      "is_original_website_entry": false,
+      "source_post_ids": [
+        "027"
+      ],
+      "date_records": [
+        {
+          "post_id": "027",
+          "instagram_post_date_or_range": "2025-02-02",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null
+        }
+      ],
+      "hero_image": "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
+      "gallery_images": [
+        "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
+        "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__02_IMG_2119.png"
+      ],
+      "variants": [
+        {
+          "variant_id": "standard",
+          "label": "Standard",
+          "price_usd": 112,
+          "description": null,
+          "source_post_ids": [
+            "027"
+          ],
+          "official_instagram_name": "Fire-Kissed Korean Roasted Chicken Wrapped in Fragrant Sesame Leaves with Bold and Savory Ssamjang",
+          "instagram_post_date_or_range": "2025-02-02",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
+          "gallery_images": [
+            "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
+            "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__02_IMG_2119.png"
+          ]
+        }
+      ],
+      "default_variant_id": "standard",
+      "customizations": [
+        {
+          "label": "Chef-assisted wrapping",
+          "surcharge_usd": 49
+        },
+        {
+          "label": "Extra ssamjang",
+          "surcharge_usd": 16
+        }
+      ]
     },
     {
       "item_id": "pork-bulgogi-with-sesame-leaves-pickled-radish",
@@ -640,120 +587,124 @@
       ]
     },
     {
-      "item_id": "korean-roasted-chicken-with-ssamjang",
+      "item_id": "pan-seared-t-bone-style-short-loin",
       "page": "experiences",
       "section": "Meat & Poultry",
-      "display_title": "Korean Roasted Chicken with Ssamjang",
-      "instagram_subtitle": "Fire-Kissed Korean Roasted Chicken Wrapped in Fragrant Sesame Leaves with Bold and Savory Ssamjang",
-      "description": "Fire-kissed Korean chicken served with fragrant leaves and savory ssamjang. Guests may undertake the complex responsibility of wrapping it themselves.",
+      "display_title": "Pan-Seared T-Bone-Style Short Loin",
+      "instagram_subtitle": null,
+      "description": "A pan-seared T-bone-style short loin, offered to patrons who wish to pay a substantial amount to observe our interpretation of steakhouse luxury.",
       "is_original_website_entry": false,
       "source_post_ids": [
-        "027"
+        "057"
       ],
       "date_records": [
         {
-          "post_id": "027",
-          "instagram_post_date_or_range": "2025-02-02",
-          "date_basis": "visible",
+          "post_id": "057",
+          "instagram_post_date_or_range": "2026-05-03",
+          "date_basis": "visible month/day; year inferred from chronology",
           "actual_cook_date": null,
           "actual_cook_date_basis": null
         }
       ],
-      "hero_image": "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
+      "hero_image": "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
       "gallery_images": [
-        "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
-        "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__02_IMG_2119.png"
+        "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__01_IMG_2193.png",
+        "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
+        "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__03_IMG_2195.png"
       ],
       "variants": [
         {
           "variant_id": "standard",
           "label": "Standard",
-          "price_usd": 112,
+          "price_usd": 189,
           "description": null,
           "source_post_ids": [
-            "027"
+            "057"
           ],
-          "official_instagram_name": "Fire-Kissed Korean Roasted Chicken Wrapped in Fragrant Sesame Leaves with Bold and Savory Ssamjang",
-          "instagram_post_date_or_range": "2025-02-02",
-          "date_basis": "visible",
+          "official_instagram_name": "Pan-Seared T-Bone-Style Short Loin",
+          "instagram_post_date_or_range": "2026-05-03",
+          "date_basis": "visible month/day; year inferred from chronology",
           "actual_cook_date": null,
           "actual_cook_date_basis": null,
-          "hero_image": "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
+          "hero_image": "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
           "gallery_images": [
-            "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__01_IMG_2118.png",
-            "photos/027_korean-roasted-chicken-with-ssamjang/027_2025-02-02_korean-roasted-chicken-with-ssamjang__02_IMG_2119.png"
+            "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__01_IMG_2193.png",
+            "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
+            "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__03_IMG_2195.png"
           ]
         }
       ],
       "default_variant_id": "standard",
       "customizations": [
         {
-          "label": "Chef-assisted wrapping",
-          "surcharge_usd": 49
+          "label": "Chef's doneness commentary",
+          "surcharge_usd": 25
         },
         {
-          "label": "Extra ssamjang",
-          "surcharge_usd": 16
+          "label": "Reserved best-looking slice",
+          "surcharge_usd": 35
         }
       ]
     },
     {
-      "item_id": "spicy-garlic-pork-bulgogi",
+      "item_id": "medium-rare-angus-top-loin-steak",
       "page": "experiences",
       "section": "Meat & Poultry",
-      "display_title": "Spicy Garlic Pork Bulgogi",
-      "instagram_subtitle": "Spicy Garlic Pork Bulgogi with Soy and Oyster Sauce served with Onions, Sesame Seeds, and Rice by Chef David",
-      "description": "Chef David's garlic-forward pork bulgogi with soy and oyster sauce, onions, sesame and rice. Not recommended before a particularly intimate conversation.",
+      "display_title": "Medium-Rare Angus Top Loin Steak",
+      "instagram_subtitle": "Medium-Rare Angus Top Loin Steak with Rosemary (I couldn't afford the ribeye at Kroger)",
+      "description": "Medium-rare Angus top loin with rosemary. The ribeye was prohibitively expensive at Kroger, so we made the financially responsible luxury choice.",
       "is_original_website_entry": false,
       "source_post_ids": [
-        "037"
+        "039"
       ],
       "date_records": [
         {
-          "post_id": "037",
-          "instagram_post_date_or_range": "2025-05-18",
-          "date_basis": "visible",
+          "post_id": "039",
+          "instagram_post_date_or_range": "2025-06-15_to_2025-07-19",
+          "date_basis": "date not shown; between adjacent dated posts",
           "actual_cook_date": null,
           "actual_cook_date_basis": null
         }
       ],
-      "hero_image": "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
+      "hero_image": "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
       "gallery_images": [
-        "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
-        "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__02_IMG_2141.png",
-        "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__03_IMG_2142.png"
+        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
+        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__02_IMG_2148.png",
+        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__03_IMG_2149.png",
+        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__04_IMG_2150.png"
       ],
       "variants": [
         {
           "variant_id": "standard",
           "label": "Standard",
-          "price_usd": 120,
+          "price_usd": 165,
           "description": null,
           "source_post_ids": [
-            "037"
+            "039"
           ],
-          "official_instagram_name": "Spicy Garlic Pork Bulgogi with Soy and Oyster Sauce served with Onions, Sesame Seeds, and Rice by Chef David",
-          "instagram_post_date_or_range": "2025-05-18",
-          "date_basis": "visible",
+          "official_instagram_name": "Medium-Rare Angus Top Loin Steak with Rosemary (I couldn't afford the ribeye at Kroger)",
+          "instagram_post_date_or_range": "2025-06-15_to_2025-07-19",
+          "date_basis": "date not shown; between adjacent dated posts",
           "actual_cook_date": null,
           "actual_cook_date_basis": null,
-          "hero_image": "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
+          "hero_image": "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
           "gallery_images": [
-            "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
-            "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__02_IMG_2141.png",
-            "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__03_IMG_2142.png"
+            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
+            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__02_IMG_2148.png",
+            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__03_IMG_2149.png",
+            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__04_IMG_2150.png"
           ]
         }
       ],
       "default_variant_id": "standard",
       "customizations": [
         {
-          "label": "Extra garlic",
-          "surcharge_usd": 18
+          "label": "Ribeye daydream surcharge",
+          "surcharge_usd": 75
         },
         {
-          "label": "Chef David signs the receipt",
-          "surcharge_usd": 30
+          "label": "Chef checks the doneness",
+          "surcharge_usd": 20
         }
       ]
     },
@@ -883,64 +834,173 @@
       ]
     },
     {
-      "item_id": "medium-rare-angus-top-loin-steak",
+      "item_id": "combo-beef-bulgogi-and-brisket",
       "page": "experiences",
       "section": "Meat & Poultry",
-      "display_title": "Medium-Rare Angus Top Loin Steak",
-      "instagram_subtitle": "Medium-Rare Angus Top Loin Steak with Rosemary (I couldn't afford the ribeye at Kroger)",
-      "description": "Medium-rare Angus top loin with rosemary. The ribeye was prohibitively expensive at Kroger, so we made the financially responsible luxury choice.",
-      "is_original_website_entry": false,
+      "display_title": "Combo Beef Bulgogi and Brisket",
+      "instagram_subtitle": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
+      "description": "Get both the bulgogi and the brisket with a side of rice for half the price!!",
+      "is_original_website_entry": true,
       "source_post_ids": [
-        "039"
+        "014"
       ],
       "date_records": [
         {
-          "post_id": "039",
-          "instagram_post_date_or_range": "2025-06-15_to_2025-07-19",
-          "date_basis": "date not shown; between adjacent dated posts",
+          "post_id": "014",
+          "instagram_post_date_or_range": "2024-10-21",
+          "date_basis": "visible",
           "actual_cook_date": null,
           "actual_cook_date_basis": null
         }
       ],
-      "hero_image": "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
+      "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
       "gallery_images": [
-        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
-        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__02_IMG_2148.png",
-        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__03_IMG_2149.png",
-        "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__04_IMG_2150.png"
+        "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+        "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
+        "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
+      ],
+      "variants": [
+        {
+          "variant_id": "medium-rare",
+          "label": "Medium Rare",
+          "price_usd": 100,
+          "description": null,
+          "source_post_ids": [
+            "014"
+          ],
+          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
+          "instagram_post_date_or_range": "2024-10-21",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+          "gallery_images": [
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
+          ]
+        },
+        {
+          "variant_id": "well-done",
+          "label": "Well Done",
+          "price_usd": 2,
+          "description": null,
+          "source_post_ids": [
+            "014"
+          ],
+          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
+          "instagram_post_date_or_range": "2024-10-21",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+          "gallery_images": [
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
+          ]
+        },
+        {
+          "variant_id": "rare",
+          "label": "Rare",
+          "price_usd": 85,
+          "description": null,
+          "source_post_ids": [
+            "014"
+          ],
+          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
+          "instagram_post_date_or_range": "2024-10-21",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+          "gallery_images": [
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
+          ]
+        },
+        {
+          "variant_id": "microwaved",
+          "label": "Microwaved",
+          "price_usd": 3,
+          "description": null,
+          "source_post_ids": [
+            "014"
+          ],
+          "official_instagram_name": "Beef Bulgolgi and Beef Brisket served with Pickled Radish and Marinated Onions",
+          "instagram_post_date_or_range": "2024-10-21",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null,
+          "hero_image": "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+          "gallery_images": [
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__01_IMG_2093.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__02_IMG_2094.png",
+            "photos/014_beef-bulgogi-brisket/014_2024-10-21_beef-bulgogi-brisket__03_IMG_2095.png"
+          ]
+        }
+      ],
+      "default_variant_id": "medium-rare",
+      "customizations": []
+    },
+    {
+      "item_id": "spicy-garlic-pork-bulgogi",
+      "page": "experiences",
+      "section": "Meat & Poultry",
+      "display_title": "Spicy Garlic Pork Bulgogi",
+      "instagram_subtitle": "Spicy Garlic Pork Bulgogi with Soy and Oyster Sauce served with Onions, Sesame Seeds, and Rice by Chef David",
+      "description": "Chef David's garlic-forward pork bulgogi with soy and oyster sauce, onions, sesame and rice. Not recommended before a particularly intimate conversation.",
+      "is_original_website_entry": false,
+      "source_post_ids": [
+        "037"
+      ],
+      "date_records": [
+        {
+          "post_id": "037",
+          "instagram_post_date_or_range": "2025-05-18",
+          "date_basis": "visible",
+          "actual_cook_date": null,
+          "actual_cook_date_basis": null
+        }
+      ],
+      "hero_image": "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
+      "gallery_images": [
+        "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
+        "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__02_IMG_2141.png",
+        "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__03_IMG_2142.png"
       ],
       "variants": [
         {
           "variant_id": "standard",
           "label": "Standard",
-          "price_usd": 165,
+          "price_usd": 120,
           "description": null,
           "source_post_ids": [
-            "039"
+            "037"
           ],
-          "official_instagram_name": "Medium-Rare Angus Top Loin Steak with Rosemary (I couldn't afford the ribeye at Kroger)",
-          "instagram_post_date_or_range": "2025-06-15_to_2025-07-19",
-          "date_basis": "date not shown; between adjacent dated posts",
+          "official_instagram_name": "Spicy Garlic Pork Bulgogi with Soy and Oyster Sauce served with Onions, Sesame Seeds, and Rice by Chef David",
+          "instagram_post_date_or_range": "2025-05-18",
+          "date_basis": "visible",
           "actual_cook_date": null,
           "actual_cook_date_basis": null,
-          "hero_image": "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
+          "hero_image": "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
           "gallery_images": [
-            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__01_IMG_2147.png",
-            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__02_IMG_2148.png",
-            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__03_IMG_2149.png",
-            "photos/039_medium-rare-angus-top-loin-steak/039_between-2025-06-15_to_2025-07-19_medium-rare-angus-top-loin-steak__04_IMG_2150.png"
+            "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png",
+            "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__02_IMG_2141.png",
+            "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__03_IMG_2142.png"
           ]
         }
       ],
       "default_variant_id": "standard",
       "customizations": [
         {
-          "label": "Ribeye daydream surcharge",
-          "surcharge_usd": 75
+          "label": "Extra garlic",
+          "surcharge_usd": 18
         },
         {
-          "label": "Chef checks the doneness",
-          "surcharge_usd": 20
+          "label": "Chef David signs the receipt",
+          "surcharge_usd": 30
         }
       ]
     },
@@ -999,66 +1059,6 @@
         {
           "label": "Napkin flight",
           "surcharge_usd": 24
-        }
-      ]
-    },
-    {
-      "item_id": "pan-seared-t-bone-style-short-loin",
-      "page": "experiences",
-      "section": "Meat & Poultry",
-      "display_title": "Pan-Seared T-Bone-Style Short Loin",
-      "instagram_subtitle": null,
-      "description": "A pan-seared T-bone-style short loin, offered to patrons who wish to pay a substantial amount to observe our interpretation of steakhouse luxury.",
-      "is_original_website_entry": false,
-      "source_post_ids": [
-        "057"
-      ],
-      "date_records": [
-        {
-          "post_id": "057",
-          "instagram_post_date_or_range": "2026-05-03",
-          "date_basis": "visible month/day; year inferred from chronology",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null
-        }
-      ],
-      "hero_image": "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
-      "gallery_images": [
-        "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__01_IMG_2193.png",
-        "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
-        "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__03_IMG_2195.png"
-      ],
-      "variants": [
-        {
-          "variant_id": "standard",
-          "label": "Standard",
-          "price_usd": 189,
-          "description": null,
-          "source_post_ids": [
-            "057"
-          ],
-          "official_instagram_name": "Pan-Seared T-Bone-Style Short Loin",
-          "instagram_post_date_or_range": "2026-05-03",
-          "date_basis": "visible month/day; year inferred from chronology",
-          "actual_cook_date": null,
-          "actual_cook_date_basis": null,
-          "hero_image": "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
-          "gallery_images": [
-            "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__01_IMG_2193.png",
-            "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__02_IMG_2194.png",
-            "photos/057_pan-seared-t-bone-style-short-loin/057_2026-05-03_pan-seared-t-bone-style-short-loin__03_IMG_2195.png"
-          ]
-        }
-      ],
-      "default_variant_id": "standard",
-      "customizations": [
-        {
-          "label": "Chef's doneness commentary",
-          "surcharge_usd": 25
-        },
-        {
-          "label": "Reserved best-looking slice",
-          "surcharge_usd": 35
         }
       ]
     },
