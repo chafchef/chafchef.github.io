@@ -127,3 +127,20 @@ footer{flex-direction:column;text-align:center}
 .course>div{padding-bottom:40px}
 .menu-note{margin:0 0 28px}
 .course-intro{margin:-10px 0 24px;line-height:1.55;max-width:75ch;color:#394b59}
+
+#experiences .card img{object-fit:contain;background:#09233b09}
+.card svg{flex:none}
+.caption{font-size:14px;color:#465965;line-height:1.5;margin:8px 0}
+#experiences .dish-photo,.missing{height:36dvh;object-fit:scale-down;background:#09233b09;border-radius:5px}
+.missing{display:grid;place-items:center;margin-bottom:18px}
+.gallery-controls{display:flex;align-items:center;justify-content:center;gap:16px;margin:-16px 0 12px;font-size:14px;font-variant-numeric:tabular-nums}
+.gallery-controls button{position:static;border-color:#09233b40}
+.gallery-controls button:hover{background:var(--ink);color:var(--paper)}
+#experiences select{display:block;width:100%;font:inherit;color:inherit;padding:12px 8px;background:#fffdf7;border:1px solid #09233b66;border-radius:4px;margin:8px 0;white-space:normal}
+#experiences fieldset{border:0;padding:0;margin:20px 0;min-width:0}
+#experiences legend{font-weight:bold;padding:0 0 6px}
+#experiences fieldset label{display:flex;align-items:center;gap:10px;cursor:pointer;padding:8px 0}
+#experiences input{accent-color:var(--ink);width:18px;height:18px;flex:none}
+#experiences b{margin-left:auto}
+@media(max-width:1000px){nav{gap:16px}}
+@media(max-width:400px){nav.open{font-size:13px;gap:0}}
