@@ -189,3 +189,7 @@ footer{flex-direction:column;text-align:center}
 [data-drink="the-mistake"]{--zoom:1.06}
 [data-drink="the-sinking-dutchman"]{--zoom:1.04;--y:-2%}
 #experiences .card[data-item="the-chaf-chef-torta-collection"] img{object-fit:cover;object-position:center bottom}
+
+.contact-map{margin-top:32px}
+.contact-map iframe{display:block;width:100%;height:clamp(240px,22vw,340px);border:0;border-radius:8px}
+.contact-map a{margin-top:10px;font-size:16px}

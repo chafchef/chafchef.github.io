@@ -50,6 +50,14 @@ export default function Contact({email}){
    <h2>Contact <i>us</i></h2>
    <p>Compliments go straight to the kitchen. Complaints go straight to Joey.</p>
    <a className="line" href={'mailto:'+email}>{email} <ArrowUpRightIcon/></a>
+   <div className="contact-map">
+    <iframe title="Chaf Chef on Google Maps in Nashville" loading="lazy" allowFullScreen
+     referrerPolicy="strict-origin-when-cross-origin"
+     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2480!2d-86.8057218!3d36.1476329!2m3!1f0!2f0!3f0!3m2!1i600!2i360!4f13.1!3m3!1m2!1s0x886467a4879264a1%3A0xd79d10562bab45b!2sChaf%20Chef!5e0!3m2!1sen!2sus!4v1798070400000!5m2!1sen!2sus"/>
+    <a className="line" href="https://maps.app.goo.gl/FZDnQVt13AKb7t3aA" target="_blank" rel="noopener noreferrer">
+     Open in Google Maps <ArrowUpRightIcon size={17}/>
+    </a>
+   </div>
   </div>
   <form onSubmit={submit} onChange={()=>setStatus("idle")}>
    <fieldset disabled={sending}>
