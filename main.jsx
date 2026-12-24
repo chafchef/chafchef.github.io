@@ -28,6 +28,7 @@ function Hero(){
   </div>
  </section>
 }
+const profileLinkName=({name,shortName})=>shortName||name.split(' ')[0]
 function Chefs(){
  const viewer=useRef()
  const [selected,setSelected]=useState(null)
@@ -39,10 +40,11 @@ function Chefs(){
   <section className="mast">
    <small>Chaf Chef　 /　 The team issue</small>
    <h1>Our <i>Chefs</i></h1>
-   <div className="jump">{chefs.map(({name})=><a key={name} href={'#chefs/'+name.split(' ')[0]}>{name.split(' ')[0]} <ArrowDown size={15}/></a>)}</div>
+   <div className="jump">{chefs.map(chef=><a key={chef.id} href={'#chefs/'+profileLinkName(chef)}>{profileLinkName(chef)} <ArrowDown size={15}/></a>)}</div>
   </section>
-  {chefs.map(({id,name,role,bio},i)=>{
-   const first=name.split(' ')[0]
+  {chefs.map((chef,i)=>{
+   const {id,name,role,bio}=chef
+   const first=profileLinkName(chef)
    const cover=photo(first)
    return <section className="profile" id={'chefs/'+first} key={name}>
     <button className="cover" onClick={()=>show(cover,name+' magazine cover')} aria-label={'Enlarge '+first+' cover'}><img src={cover} alt={name+' magazine cover'}/></button>

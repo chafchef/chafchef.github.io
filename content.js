@@ -3,10 +3,10 @@ export const chefs = [
  bio:'Miguel leads the kitchen and makes each gordita by hand. If you’re waiting for breakfast, he’s probably still getting the potatoes just right for his tacos.'},
  {id:31, name:'David Om', role:'Head Chef',
  bio:'David is the reason we always have rice on the table. His signature beef bulgogi comes with sesame leaves and a bowl of rice so good that nobody has thought to ask what he puts in it.'},
- {id:32, name:'Joey Xie', role:'Sous Chef',
+ {id:32, name:'Joey Xie', role:'Specially-Needs Sous Chef Joey',
  bio:'Give Joey an iron wok and he’ll turn jasmine rice, egg yolks and pork into his signature golden fried rice. Give him a four-piece quesadilla and he’ll bring you three pieces.'},
- {id:33, name:'Nik Huffmon', role:'Director of Beverage Operations & Executive Mixologist',
- bio:'Nik runs the drinks side of Chaf Chef. He takes the mixing seriously, even when dinner comes out of a microwave. Joey helps keep the bar stocked with ice from the dining hall.'}
+ {id:33, name:'Nikolas Huffmon', shortName:'Nik', role:'Director of Beverage Operations, Executive Mixologist & Chief Technology Officer',
+ bio:'Nikolas runs the drinks side of Chaf Chef. He takes the mixing seriously, even when dinner comes out of a microwave. Joey helps keep the bar stocked with ice from the dining hall.'}
 ]
 export const menu = [
  [12,"Beef Bulgogi","David’s signature beef with sesame leaves, rice and dipping sauce."],
