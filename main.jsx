@@ -71,7 +71,7 @@ function Videos(){
  ]
  return <section className="panel videos">
   <small>From the kitchen</small>
-  <h1>Cooking <i>Videos</i></h1>
+  <h1>Culinary <i>Films</i></h1>
   <div className="video-grid">
    {videos.map(({title,id})=><section key={id}>
     <iframe title={title} src={'https://www.youtube-nocookie.com/embed/'+id}
@@ -102,7 +102,7 @@ function App(){
  const brand=<a className="brand" href="#home"><img src={photo(28)} alt=""/>Chaf Chef</a>
  return <>
  <header onClick={e=>{if(e.target.closest('a'))toggle(false)}}>{brand}
- <nav className={open?'open':''}><a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#beverages">Artisanal Elixirs</a><a href="#chefs">Our Chefs</a><a href="#videos">Videos</a></nav>
+ <nav className={open?'open':''}><a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#beverages">Artisanal Elixirs</a><a href="#chefs">Our Chefs</a><a href="#videos">Films</a></nav>
  <a className="pill" href="#contact">Contact us <ArrowUpRight size={17}/></a>
  <button className="mobile" aria-label="Menu" aria-expanded={open} onClick={()=>toggle(!open)}>{open?<X/>:<Menu/>}</button></header>
  <main>{route==='#videos'?<Videos/>:route==='#beverages'?<Dining drinks/>:route.split('/')[0]==='#chefs'?<Chefs/>:contact?<Contact email={email}/>:
