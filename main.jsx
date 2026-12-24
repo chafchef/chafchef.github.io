@@ -1,4 +1,4 @@
-import Heritage from './Heritage'
+import Heritage,{Collaborators} from './Heritage'
 import Dining from './Dining'
 import Contact from './Contact'
 import React,{useState,useEffect,useRef} from 'react'
@@ -41,7 +41,10 @@ function Chefs(){
   <section className="mast">
    <small>Chaf Chef　 /　 The team issue</small>
    <h1>Our <i>Chefs</i></h1>
-   <div className="jump">{chefs.map(chef=><a key={chef.id} href={'#chefs/'+profileLinkName(chef)}>{profileLinkName(chef)} <ArrowDown size={15}/></a>)}</div>
+   <div className="jump">
+    {chefs.map(chef=><a key={chef.id} href={'#chefs/'+profileLinkName(chef)}>{profileLinkName(chef)} <ArrowDown size={15}/></a>)}
+    <a href="#chefs/collaborators">Distinguished Collaborators <ArrowDown size={15}/></a>
+   </div>
   </section>
   {chefs.map((chef,i)=>{
    const {id,name,role,bio}=chef
@@ -61,6 +64,7 @@ function Chefs(){
     </div>
    </section>
   })}
+  <Collaborators/>
   <dialog className="reader" ref={viewer} onClose={()=>setSelected(null)} aria-label={selected?.alt} onClick={e=>{if(e.target===viewer.current)viewer.current.close()}}>
    <button className="dismiss" aria-label="Close" onClick={()=>viewer.current.close()}><X/></button>
    {selected&&<button key={selected.src} className="zoom" aria-label="Toggle image zoom" onClick={e=>e.currentTarget.classList.toggle("large")}><img {...selected}/></button>}

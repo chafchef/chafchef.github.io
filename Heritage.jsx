@@ -38,6 +38,14 @@ export default function Heritage(){
    </div>
    <img loading="lazy" src="./heritage-map.svg" alt="United States map highlighting Nashville, Houston, St. Louis, Orlando and Atlanta"/>
   </section>
+  <section className="outlook"><h2>Looking <i>Ahead</i></h2>{paragraphs(story.future)}
+   <p className="notice">{disclaimer}</p>
+  </section>
+ </div>
+}
+
+export function Collaborators(){
+ return <div className="heritage" id="chefs/collaborators">
   <section className="chapter credits">
    <div className="split"><h2>Distinguished Culinary <i>Collaborators</i></h2><div>{paragraphs(story.thanks)}</div></div>
    <ul>{story.people.map(({name,role,dish,image,specialties})=><li key={name} className={specialties?"pastry-feature":undefined}>
@@ -45,9 +53,6 @@ export default function Heritage(){
     {specialties&&<p>{specialties}</p>}
     {image&&<img loading="lazy" src={'./'+image+'.small.webp'} alt={dish}/>}
    </li>)}</ul>
-  </section>
-  <section className="outlook"><h2>Looking <i>Ahead</i></h2>{paragraphs(story.future)}
-   <p className="notice">{disclaimer}</p>
   </section>
  </div>
 }
