@@ -188,3 +188,4 @@ footer{flex-direction:column;text-align:center}
 [data-drink="liquid-jade"]{--zoom:1.5;--y:-6%}
 [data-drink="the-mistake"]{--zoom:1.06}
 [data-drink="the-sinking-dutchman"]{--zoom:1.04;--y:-2%}
+#experiences .card[data-item="the-chaf-chef-torta-collection"] img{object-fit:cover;object-position:center bottom}
