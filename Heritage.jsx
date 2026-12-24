@@ -48,7 +48,7 @@ export function Collaborators(){
  return <div className="heritage" id="chefs/collaborators">
   <section className="chapter credits">
    <div className="split"><h2>Distinguished Culinary <i>Collaborators</i></h2><div>{paragraphs(story.thanks)}</div></div>
-   <ul>{story.people.map(({name,role,dish,image,contribution,specialties,cakes})=><li key={name} className={specialties?"pastry-feature":undefined}>
+   <ul>{story.people.map(({name,role,dish,image,contribution,specialties,cakes,bottles})=><li key={name} className={specialties?"pastry-feature":undefined}>
     <div><h3>{name}</h3><p>{role}</p>{dish&&<em>{dish}</em>}{contribution&&<p>{contribution}</p>}</div>
     {specialties&&<p>{specialties}</p>}
     {cakes&&<div className="cake-gallery">{cakes.map(({file,caption})=>
@@ -56,6 +56,9 @@ export function Collaborators(){
       <img loading="lazy" src={'./pastry/'+file+'.png'} alt={caption}/>
       <figcaption>{caption}</figcaption>
      </figure>
+    )}</div>}
+    {bottles&&<div className="bottle-pair">{bottles.map(({file,alt})=>
+     <img key={file} loading="lazy" src={'./collaborators/'+file} alt={alt}/>
     )}</div>}
     {image&&<img loading="lazy" src={'./'+image+'.small.webp'} alt={dish}/>}
    </li>)}</ul>

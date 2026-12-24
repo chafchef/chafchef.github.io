@@ -119,11 +119,16 @@
     {
       "name": "Evan Ticknor",
       "role": "Culinary Collaborator",
-      "dish": "Budae Jjigae"
+      "dish": "Budae Jjigae",
+      "image": "photos/028_budae-jjigae/028_2025-02-08_budae-jjigae__01_IMG_2120.png"
     },
     {
       "name": "Winston Nfor Kanjo Ndi",
-      "role": "Distinguished Culinary Collaborator"
+      "role": "Distinguished Collaborator",
+      "bottles": [
+        {"file": "CasaCuervo1800CoconutTequila1Lt.avif", "alt": "1800 Coconut Tequila"},
+        {"file": "jack-daniels-tennessee-fire.avif", "alt": "Jack Daniel’s Tennessee Fire"}
+      ]
     }
   ],
   "future": [

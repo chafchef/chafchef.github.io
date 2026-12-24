@@ -70,3 +70,7 @@
 .credits .split h2{margin:0}
 .credits .split i{color:#e7c78d}
 @media(max-width:900px){.heritage .credits .split{gap:18px}}
+
+.credits .bottle-pair{display:flex;flex:0 0 min(34%,170px);mix-blend-mode:multiply}
+.heritage .bottle-pair img{width:50%;aspect-ratio:1/2;object-fit:cover}
+.credits li:has(.bottle-pair) h3{text-wrap:balance}
