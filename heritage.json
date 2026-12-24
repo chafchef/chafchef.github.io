@@ -57,14 +57,19 @@
   ],
   "people": [
     {
+      "name": "Michelle Liu",
+      "role": "Distinguished Guest Pastry Chef",
+      "specialties": "Her cheesecakes include Strawberry, Basque, Dill-Pickle, Earl Grey, and Blueberry."
+    },
+    {
       "name": "Jerald Arden Paul Freeman",
       "role": "Guest Chef",
       "image": "photos/036_crimson-tuna-egg-poke-bowl/036_2025-04-27_crimson-tuna-egg-poke-bowl__02_IMG_2138.png",
       "dish": "Crimson Tuna & Egg Poke Bowl"
     },
     {
-      "name": "Lili",
-      "role": "Guest Chef and aunt of Executive Chef Miguel",
+      "name": "Miguel's Aunt",
+      "role": "Guest Chef",
       "image": "photos/041_all-american-cheeseburger-crinkle-cut-fries/041_2025-07-22_all-american-cheeseburger-crinkle-cut-fries__01_IMG_2153.png",
       "dish": "Flame-Grilled All-American Cheeseburger with Golden Crinkle-Cut Fries"
     },
@@ -79,10 +84,6 @@
       "role": "Guest Chef & Distinguished Culinary Collaborator",
       "image": "photos/048_three-cheese-eggplant-lasagna/048_2025-12-25_three-cheese-eggplant-lasagna__03_IMG_2178.png",
       "dish": "Three-Cheese Eggplant Lasagna"
-    },
-    {
-      "name": "Michelle Liu",
-      "role": "Distinguished Culinary Collaborator"
     },
     {
       "name": "Juan Aguilar",

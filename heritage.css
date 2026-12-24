@@ -49,3 +49,7 @@
  .heritage .presence li{flex-wrap:wrap}
  .heritage .credits ul{margin-top:18px}
 }
+.credits .pastry-feature{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding-block:36px}
+.heritage .pastry-feature h3{font-size:clamp(42px,4vw,68px)}
+.heritage .pastry-feature>p{font:italic clamp(25px,2.2vw,36px)/1.25 var(--serif);margin:0;text-wrap:pretty}
+@media(max-width:900px){.credits .pastry-feature{grid-template-columns:1fr;gap:20px}}

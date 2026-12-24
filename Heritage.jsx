@@ -40,8 +40,9 @@ export default function Heritage(){
   </section>
   <section className="chapter credits">
    <div className="split"><h2>Distinguished Culinary <i>Collaborators</i></h2><div>{paragraphs(story.thanks)}</div></div>
-   <ul>{story.people.map(({name,role,dish,image})=><li key={name}>
+   <ul>{story.people.map(({name,role,dish,image,specialties})=><li key={name} className={specialties?"pastry-feature":undefined}>
     <div><h3>{name}</h3><p>{role}</p>{dish&&<em>{dish}</em>}</div>
+    {specialties&&<p>{specialties}</p>}
     {image&&<img loading="lazy" src={'./'+image+'.small.webp'} alt={dish}/>}
    </li>)}</ul>
   </section>
