@@ -87,6 +87,12 @@
       "dish": "Crimson Tuna & Egg Poke Bowl"
     },
     {
+      "name": "Juan Aguilar",
+      "role": "Distinguished Culinary Collaborator",
+      "image": "pastry/tanghulu",
+      "dish": "Tanghulu Dessert"
+    },
+    {
       "name": "Miguel's Aunt",
       "role": "Guest Chef",
       "image": "photos/041_all-american-cheeseburger-crinkle-cut-fries/041_2025-07-22_all-american-cheeseburger-crinkle-cut-fries__01_IMG_2153.png",
@@ -103,12 +109,6 @@
       "role": "Guest Chef & Distinguished Culinary Collaborator",
       "image": "photos/048_three-cheese-eggplant-lasagna/048_2025-12-25_three-cheese-eggplant-lasagna__01_IMG_2176.png",
       "dish": "Three-Cheese Eggplant Lasagna"
-    },
-    {
-      "name": "Juan Aguilar",
-      "role": "Distinguished Culinary Collaborator",
-      "image": "pastry/tanghulu",
-      "dish": "Tanghulu Dessert"
     },
     {
       "name": "Rebecca Om",
