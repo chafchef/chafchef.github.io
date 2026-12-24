@@ -81,6 +81,7 @@
     },
     {
       "name": "Jerald Arden Paul Freeman",
+      "contribution": "He also made the Ube Dessert served with the pork bulgogi and sesame leaves.",
       "role": "Guest Chef",
       "image": "photos/036_crimson-tuna-egg-poke-bowl/036_2025-04-27_crimson-tuna-egg-poke-bowl__02_IMG_2138.png",
       "dish": "Crimson Tuna & Egg Poke Bowl"
@@ -100,7 +101,7 @@
     {
       "name": "David's Mother",
       "role": "Guest Chef & Distinguished Culinary Collaborator",
-      "image": "photos/048_three-cheese-eggplant-lasagna/048_2025-12-25_three-cheese-eggplant-lasagna__03_IMG_2178.png",
+      "image": "photos/048_three-cheese-eggplant-lasagna/048_2025-12-25_three-cheese-eggplant-lasagna__01_IMG_2176.png",
       "dish": "Three-Cheese Eggplant Lasagna"
     },
     {
@@ -108,6 +109,17 @@
       "role": "Distinguished Culinary Collaborator",
       "image": "pastry/tanghulu",
       "dish": "Tanghulu Dessert"
+    },
+    {
+      "name": "Rebecca Om",
+      "role": "Recipe Contributor",
+      "dish": "Spicy Garlic Pork Bulgogi",
+      "image": "photos/037_spicy-garlic-pork-bulgogi/037_2025-05-18_spicy-garlic-pork-bulgogi__01_IMG_2140.png"
+    },
+    {
+      "name": "Evan Ticknor",
+      "role": "Culinary Collaborator",
+      "dish": "Budae Jjigae"
     },
     {
       "name": "Winston Nfor Kanjo Ndi",

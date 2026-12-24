@@ -17,7 +17,7 @@
 .heritage figcaption{font:italic clamp(20px,2vw,34px) var(--serif);margin-top:12px}
 .heritage :is(.origin,.locations,.split,.presence){display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:start}
 .heritage .origin,.heritage .presence{align-items:center}
-.heritage .locations,.heritage .credits{border-top:var(--rule)}
+.heritage .locations{border-top:var(--rule)}
 .heritage .locations li{position:relative;border-left:var(--rule);padding:0 0 40px 32px}
 .heritage .locations li:last-child{border-color:transparent;padding-bottom:0}
 .heritage .locations li:before{content:'';position:absolute;top:0;left:-7px;width:11px;height:11px;background:var(--paper);border:1px solid;border-radius:50%}
@@ -58,3 +58,15 @@
 .credits .cake-gallery img{width:100%;max-width:none;max-height:none;aspect-ratio:1;object-fit:cover}
 .credits .cake-gallery figcaption{font-size:clamp(19px,1.8vw,30px);margin-top:8px}
 @media(max-width:900px){.cake-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
+
+.heritage .credits{padding-top:0}
+.credits .split{
+ padding-block:clamp(40px,5vw,84px);
+ color:var(--paper);
+ background:var(--ink);
+ box-shadow:0 0 0 100vmax var(--ink);
+ clip-path:inset(0 -100vmax);
+}
+.credits .split h2{margin:0}
+.credits .split i{color:#e7c78d}
+@media(max-width:900px){.heritage .credits .split{gap:18px}}

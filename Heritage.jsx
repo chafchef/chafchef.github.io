@@ -48,8 +48,8 @@ export function Collaborators(){
  return <div className="heritage" id="chefs/collaborators">
   <section className="chapter credits">
    <div className="split"><h2>Distinguished Culinary <i>Collaborators</i></h2><div>{paragraphs(story.thanks)}</div></div>
-   <ul>{story.people.map(({name,role,dish,image,specialties,cakes})=><li key={name} className={specialties?"pastry-feature":undefined}>
-    <div><h3>{name}</h3><p>{role}</p>{dish&&<em>{dish}</em>}</div>
+   <ul>{story.people.map(({name,role,dish,image,contribution,specialties,cakes})=><li key={name} className={specialties?"pastry-feature":undefined}>
+    <div><h3>{name}</h3><p>{role}</p>{dish&&<em>{dish}</em>}{contribution&&<p>{contribution}</p>}</div>
     {specialties&&<p>{specialties}</p>}
     {cakes&&<div className="cake-gallery">{cakes.map(({file,caption})=>
      <figure key={file}>
