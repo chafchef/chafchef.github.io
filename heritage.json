@@ -59,7 +59,25 @@
     {
       "name": "Michelle Liu",
       "role": "Distinguished Guest Pastry Chef",
-      "specialties": "Her cheesecakes include Strawberry, Basque, Dill-Pickle, Earl Grey, and Blueberry."
+      "specialties": "Michelle’s cheesecake collection also includes Earl Grey and Blueberry.",
+      "cakes": [
+        {
+          "file": "strawberry",
+          "caption": "Strawberry Cheesecake"
+        },
+        {
+          "file": "strawberry-sliced",
+          "caption": "Strawberry Cheesecake, Sliced"
+        },
+        {
+          "file": "basque",
+          "caption": "Basque Cheesecake"
+        },
+        {
+          "file": "dill-pickle",
+          "caption": "Dill-Pickle Cheesecake"
+        }
+      ]
     },
     {
       "name": "Jerald Arden Paul Freeman",

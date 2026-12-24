@@ -53,3 +53,8 @@
 .heritage .pastry-feature h3{font-size:clamp(42px,4vw,68px)}
 .heritage .pastry-feature>p{font:italic clamp(25px,2.2vw,36px)/1.25 var(--serif);margin:0;text-wrap:pretty}
 @media(max-width:900px){.credits .pastry-feature{grid-template-columns:1fr;gap:20px}}
+.credits .pastry-feature{row-gap:26px}
+.cake-gallery{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.credits .cake-gallery img{width:100%;max-width:none;max-height:none;aspect-ratio:1;object-fit:cover}
+.credits .cake-gallery figcaption{font-size:clamp(19px,1.8vw,30px);margin-top:8px}
+@media(max-width:900px){.cake-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
