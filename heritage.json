@@ -75,8 +75,10 @@
       "dish": "Crimson Sunset Cocktail"
     },
     {
-      "name": "David's Mother",
-      "role": "Distinguished Culinary Collaborator"
+      "name": "David's Mother (@jy_baek_1)",
+      "role": "Guest Chef & Distinguished Culinary Collaborator",
+      "image": "photos/048_three-cheese-eggplant-lasagna/048_2025-12-25_three-cheese-eggplant-lasagna__03_IMG_2178.png",
+      "dish": "Three-Cheese Eggplant Lasagna"
     },
     {
       "name": "Michelle Liu",
@@ -89,12 +91,6 @@
     {
       "name": "Winston Nfor Kanjo Ndi",
       "role": "Distinguished Culinary Collaborator"
-    },
-    {
-      "name": "@jy_baek_1",
-      "role": "Guest Chef",
-      "image": "photos/048_three-cheese-eggplant-lasagna/048_2025-12-25_three-cheese-eggplant-lasagna__03_IMG_2178.png",
-      "dish": "Three-Cheese Eggplant Lasagna"
     }
   ],
   "future": [
