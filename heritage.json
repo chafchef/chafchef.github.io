@@ -105,7 +105,9 @@
     },
     {
       "name": "Juan Aguilar",
-      "role": "Distinguished Culinary Collaborator"
+      "role": "Distinguished Culinary Collaborator",
+      "image": "pastry/tanghulu",
+      "dish": "Tanghulu Dessert"
     },
     {
       "name": "Winston Nfor Kanjo Ndi",
