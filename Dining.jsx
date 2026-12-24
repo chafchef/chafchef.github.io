@@ -1,12 +1,12 @@
 import React,{useEffect,useRef,useState} from 'react'
 import {ArrowUpRight,ArrowRight,ArrowLeft,ArrowDown,X} from 'lucide-react'
-import {menu_items,disclaimer} from './menu.json'
+import {menu_items,disclaimer,section_intros} from './menu.json'
 import lighting from './menuLighting.json'
 import wix from './wix-menu.json'
 
 const courses=Object.groupBy(menu_items,item=>item.section)
 const food=Object.keys(courses).filter(name=>name!=='Artisanal Elixirs')
-const intros=Object.fromEntries([0,9].map(i=>[wix[i].section,wix[i].intro]))
+const intros={[wix[0].section]:wix[0].intro,...section_intros}
 const money=value=>'$'+value.toLocaleString('en-US')
 const url=(path,small=false)=>'./'+path+(small?'.small.webp':'.webp')
 
