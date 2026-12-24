@@ -107,6 +107,7 @@ export default function Dining({drinks=false}){
   {!drinks&&<p className="menu-note">Deluxe Premium Tasting Menu · Served on an irregular basis.</p>}
   {groups.map((title,i)=>{
    const open=expanded.includes(title)
+   const signature=title==="Signature Selections"
    return <React.Fragment key={title}>
    {i===1&&!drinks&&<div className="category-links" role="navigation" aria-label="Food categories">
     <small id="category-index" tabIndex={-1}>Browse by category</small>
@@ -116,10 +117,10 @@ export default function Dining({drinks=false}){
      </button>
     )}</div>
    </div>}
-   <section className="course">
+   <section className={signature?"course signature":"course"}>
     {!drinks&&<h3><button id={'heading-'+i} aria-expanded={open} aria-controls={'course-'+i}
      onClick={()=>setExpanded(open?expanded.filter(n=>n!==title):[...expanded,title])}>
-     {title}<ArrowDown size={23} aria-hidden="true"/>
+     {signature?<span>Signature <em>Selections</em></span>:title}<ArrowDown size={23} aria-hidden="true"/>
     </button></h3>}
     {intros[title]&&<p className="course-intro">{intros[title]}</p>}
     <div id={'course-'+i} hidden={!open}>

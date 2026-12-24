@@ -193,3 +193,31 @@ footer{flex-direction:column;text-align:center}
 .contact-map{margin-top:32px}
 .contact-map iframe{display:block;width:100%;height:clamp(240px,22vw,340px);border:0;border-radius:8px}
 .contact-map a{margin-top:10px;font-size:16px}
+
+/* Signature Selections */
+.course.signature{
+ --gold:#e7c78d;
+ background:var(--ink);
+ color:var(--paper);
+ border:0;
+ outline:1px solid #e7c78da6;
+ outline-offset:-9px;
+ padding:clamp(28px,3vw,52px) clamp(22px,3.5vw,72px);
+ margin:36px -3.5vw 12px;
+}
+.signature h3{font-size:clamp(32px,5vw,82px);line-height:1.1}
+.signature h3 button{position:relative;justify-content:center;padding:0 24px 12px;text-align:center;letter-spacing:-.025em}
+.signature h3 button:hover,.signature em,.signature svg{color:var(--gold)}
+.signature h3 svg{position:absolute;right:0;width:clamp(18px,2vw,26px)}
+.signature h3 span::before{
+ content:"";display:block;width:144px;height:12px;margin:0 auto 14px;
+ background:linear-gradient(var(--gold),var(--gold)) left center/43% 1px no-repeat,
+ linear-gradient(var(--gold),var(--gold)) right center/43% 1px no-repeat,
+ radial-gradient(closest-side,var(--gold) 95%,transparent) center/10px 10px no-repeat;
+}
+.signature .course-intro{color:var(--paper);margin:0 auto;text-align:center;text-wrap:balance;font-size:clamp(14px,1.2vw,18px)}
+.signature>div{padding:clamp(24px,2.5vw,44px) 0 0}
+.signature .card span{font-size:clamp(26px,2.3vw,42px);line-height:1.14;text-wrap:balance}
+.signature .card:hover span{color:var(--gold)}
+#experiences .signature .card img{background:#ffffff0a}
+.signature button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
