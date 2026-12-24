@@ -1,0 +1,51 @@
+@media(min-width:801px) and (max-width:1270px){
+ header nav{gap:clamp(10px,1.6vw,20px);font-size:14px}
+}
+@media(min-width:801px) and (max-width:960px){
+ header nav{display:none}
+ header nav.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--paper);justify-content:space-evenly;padding:20px 0}
+ header .mobile{display:flex;margin-left:16px}
+ header .pill{margin-left:auto}
+}
+.heritage{--rule:1px solid #09233b40}
+.heritage .chapter{width:min(86%,1400px);margin:auto;padding-block:clamp(54px,7vw,118px)}
+.heritage h2{font-size:clamp(48px,5.2vw,90px);line-height:1.03;margin:0 0 32px;text-wrap:balance}
+.heritage h3{font-size:clamp(32px,2.8vw,50px);line-height:1.08;margin:0}
+.heritage p{line-height:1.7;font-size:clamp(16px,1.2vw,20px);margin:0 0 1em;max-width:66ch}
+.heritage figure,.heritage ul,.heritage ol{margin:0;padding:0;list-style:none}
+.heritage img{display:block;width:100%;border-radius:5px}
+.heritage figcaption{font:italic clamp(20px,2vw,34px) var(--serif);margin-top:12px}
+.heritage :is(.origin,.locations,.split,.presence){display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:start}
+.heritage .origin,.heritage .presence{align-items:center}
+.heritage .locations,.heritage .credits{border-top:var(--rule)}
+.heritage .locations li{position:relative;border-left:var(--rule);padding:0 0 40px 32px}
+.heritage .locations li:last-child{border-color:transparent;padding-bottom:0}
+.heritage .locations li:before{content:'';position:absolute;top:0;left:-7px;width:11px;height:11px;background:var(--paper);border:1px solid;border-radius:50%}
+.heritage .locations li:last-child:before{background:var(--ink)}
+.heritage .locations small{margin-bottom:14px}
+.heritage .locations small:before{display:none}
+.heritage .locations p{margin:12px 0 0}
+.heritage .bar,.heritage .outlook{background:var(--ink);color:var(--paper)}
+.heritage .line{width:fit-content;margin-top:22px}
+.flight{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;margin-top:48px}
+.flight img{aspect-ratio:1;object-fit:cover}
+.heritage .presence li{border-top:var(--rule);padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;font:clamp(22px,2vw,34px) var(--serif)}
+.presence li span{font:14px 'DM Sans',sans-serif;text-align:right}
+.heritage .credits ul{display:grid;grid-template-columns:1fr 1fr;column-gap:5vw;margin-top:42px}
+.credits li{border-top:var(--rule);display:flex;align-items:center;justify-content:space-between;padding:26px 0;gap:18px}
+.heritage .credits img{width:28%;max-width:150px;max-height:175px;object-fit:contain}
+.heritage .credits p{font-size:15px;margin:8px 0 0}
+.credits em{display:block;font:italic 22px/1.2 var(--serif);margin-top:8px}
+.heritage .outlook{text-align:center;padding:clamp(54px,7vw,118px) 7%}
+.heritage .outlook p{margin-inline:auto}
+.heritage .outlook .notice{font-size:13px;margin-top:42px}
+@media(max-width:900px){
+ .heritage :is(.origin,.locations,.split,.presence),.heritage .credits ul{grid-template-columns:100%;gap:0}
+ .heritage .origin figure,.heritage .presence img,.heritage .locations ol{margin-top:24px}
+ .heritage .mast h1{font-size:15vw}
+ .heritage h2{font-size:clamp(40px,9vw,62px)}
+ .heritage h3{font-size:30px}
+ .heritage .flight figcaption{font-size:clamp(16px,4vw,22px)}
+ .heritage .presence li{flex-wrap:wrap}
+ .heritage .credits ul{margin-top:18px}
+}

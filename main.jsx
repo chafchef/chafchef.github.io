@@ -1,3 +1,4 @@
+import Heritage from './Heritage'
 import Dining from './Dining'
 import Contact from './Contact'
 import React,{useState,useEffect,useRef} from 'react'
@@ -104,10 +105,10 @@ function App(){
  const brand=<a className="brand" href="#home"><img src={photo(28)} alt=""/>Chaf Chef</a>
  return <>
  <header onClick={e=>{if(e.target.closest('a'))toggle(false)}}>{brand}
- <nav className={open?'open':''}><a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#beverages">Artisanal Elixirs</a><a href="#chefs">Our Chefs</a><a href="#videos">Films</a></nav>
+ <nav className={open?'open':''}><a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#beverages">Artisanal Elixirs</a><a href="#heritage">Our Heritage</a><a href="#chefs">Our Chefs</a><a href="#videos">Films</a></nav>
  <a className="pill" href="#contact">Contact us <ArrowUpRight size={17}/></a>
  <button className="mobile" aria-label="Menu" aria-expanded={open} onClick={()=>toggle(!open)}>{open?<X/>:<Menu/>}</button></header>
- <main>{route==='#videos'?<Videos/>:route==='#beverages'?<Dining drinks/>:route.split('/')[0]==='#chefs'?<Chefs/>:contact?<Contact email={email}/>:
+ <main>{route==='#heritage'?<Heritage/>:route==='#videos'?<Videos/>:route==='#beverages'?<Dining drinks/>:route.split('/')[0]==='#chefs'?<Chefs/>:contact?<Contact email={email}/>:
  <><Hero/><Dining/>
  <section id="team" className="panel"><small>The people behind the plates</small><h2>Our <i>Chefs</i></h2>
  <p>Chaf Chef started in a dorm at Chaffin Place in 2024. Three kitchens later, we’ve gained roughly one countertop and kept the same four friends.</p>
