@@ -158,9 +158,13 @@ export default function Dining({drinks=false}){
   {!drinks&&<p className="menu-note">Deluxe Premium Tasting Menu · Served on an irregular basis.</p>}
   <div className={drinks?"menu-layout":"menu-layout has-rail"}>
    {!drinks&&<aside className="category-rail" aria-label="Food categories" role="navigation">
-    <p>Explore the menu</p>
-    {groups.map((title,i)=><button key={title} type="button" aria-controls={'course-'+i}
-     aria-current={active===title?'location':undefined} onClick={()=>jumpTo(title,i)}>{title}</button>)}
+    <div className="category-rail-panel">
+     {groups.map((title,i)=><button key={title} type="button" aria-label={title} aria-controls={'course-'+i}
+      aria-current={active===title?'location':undefined} onClick={()=>jumpTo(title,i)}>
+      <span className="category-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span>
+      <span className="category-name">{title}</span>
+     </button>)}
+    </div>
    </aside>}
    <div className="menu-courses">
   {groups.map((title,i)=>{
