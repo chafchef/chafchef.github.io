@@ -6,6 +6,7 @@ import wix from './wix-menu.json'
 
 const courses=Object.groupBy(menu_items,item=>item.section)
 const food=Object.keys(courses).filter(name=>name!=='Artisanal Elixirs')
+const beverages=['Artisanal Elixirs']
 const intros={[wix[0].section]:wix[0].intro,...section_intros}
 const money=value=>'$'+value.toLocaleString('en-US')
 const url=(path,small=false)=>'./'+path+(small?'.small.webp':'.webp')
@@ -40,7 +41,7 @@ function Gallery({variant,title}){
  const index=images.indexOf(photo)
  const move=step=>setPhoto(images[(index+step+images.length)%images.length])
  return <>
-  <img style={tone(photo)} className="dish-photo" src={url(photo)} alt={title+' · '+variant.label}/>
+  <img key={photo} style={tone(photo)} className="dish-photo" src={url(photo)} alt={title+' · '+variant.label}/>
   {images.length>1&&<div className="gallery-controls">
    <button aria-label="Previous photo" onClick={()=>move(-1)}><ArrowLeft/></button>
    <span aria-live="polite">{index+1} / {images.length}</span>
@@ -85,17 +86,67 @@ function Details({item,close}){
 }
 
 export default function Dining({drinks=false}){
- const groups=drinks?['Artisanal Elixirs']:food
+ const groups=drinks?beverages:food
  const [expanded,setExpanded]=useState([groups[0]])
  const [dish,select]=useState(null)
+ const [active,setActive]=useState(groups[0])
+ const menuRef=useRef(null)
+
+ // Keep the desktop rail in sync with the section at the reading position.
+ useEffect(()=>{
+  if(drinks)return
+  const media=window.matchMedia('(min-width:1100px)')
+  let frame=0
+  function update(){
+   frame=0
+   if(!media.matches)return
+   const headings=[...menuRef.current.querySelectorAll('[data-menu-heading]')]
+   const readingLine=Math.min(170,window.innerHeight*.28)
+   let current=headings[0]
+   for(const heading of headings){
+    if(heading.getBoundingClientRect().top<=readingLine)current=heading
+    else break
+   }
+   if(current)setActive(current.dataset.menuHeading)
+  }
+  function request(){if(!frame)frame=requestAnimationFrame(update)}
+  window.addEventListener('scroll',request,{passive:true})
+  window.addEventListener('resize',request)
+  media.addEventListener('change',request)
+  request()
+  return ()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',request);window.removeEventListener('resize',request);media.removeEventListener('change',request)}
+ },[drinks,expanded])
+
+ // Reveal only the cards that enter view, without hiding any content by default.
+ useEffect(()=>{
+  const media=window.matchMedia('(min-width:1100px) and (prefers-reduced-motion:no-preference)')
+  let observer
+  function observe(){
+   observer?.disconnect()
+   if(!media.matches||!('IntersectionObserver' in window))return
+   observer=new IntersectionObserver(entries=>{
+    for(const entry of entries){
+     if(entry.isIntersecting){entry.target.classList.add('card-revealed');observer.unobserve(entry.target)}
+    }
+   },{threshold:.12})
+   menuRef.current.querySelectorAll('.grid .card:not(.card-revealed)').forEach(card=>observer.observe(card))
+  }
+  media.addEventListener('change',observe)
+  observe()
+  return ()=>{observer?.disconnect();media.removeEventListener('change',observe)}
+ },[drinks,expanded])
+
  function jumpTo(title,index){
   setExpanded(current=>current.includes(title)?current:[...current,title])
+  setActive(title)
   const heading=document.getElementById('heading-'+index)
+  if(!heading)return
   heading.focus({preventScroll:true})
-  heading.scrollIntoView({block:'start'})
+  const smooth=window.matchMedia('(min-width:1100px) and (prefers-reduced-motion:no-preference)').matches
+  heading.scrollIntoView({block:'start',behavior:smooth?'smooth':'auto'})
  }
  const all=expanded.length===groups.length
- return <section id="experiences" className="panel">
+ return <section ref={menuRef} id="experiences" className={drinks?"panel":"panel food-menu"}>
   <MenuLighting/>
   <small>{drinks?'From the bar':'From the kitchen'}</small>
   <div className="row"><h2>{drinks?'Artisanal Elixirs':'Experiences'}</h2>
@@ -105,6 +156,17 @@ export default function Dining({drinks=false}){
     </button>}
   </div>
   {!drinks&&<p className="menu-note">Deluxe Premium Tasting Menu · Served on an irregular basis.</p>}
+  <div className={drinks?"menu-layout":"menu-layout has-rail"}>
+   {!drinks&&<aside className="category-rail" aria-label="Food categories" role="navigation">
+    <div className="category-rail-panel">
+     {groups.map((title,i)=><button key={title} type="button" aria-label={title} aria-controls={'course-'+i}
+      aria-current={active===title?'location':undefined} onClick={()=>jumpTo(title,i)}>
+      <span className="category-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span>
+      <span className="category-name">{title}</span>
+     </button>)}
+    </div>
+   </aside>}
+   <div className="menu-courses">
   {groups.map((title,i)=>{
    const open=expanded.includes(title)
    const signature=title==="Signature Selections"
@@ -118,8 +180,8 @@ export default function Dining({drinks=false}){
     )}</div>
    </div>}
    <section className={signature?"course signature":"course"}>
-    {!drinks&&<h3><button id={'heading-'+i} aria-expanded={open} aria-controls={'course-'+i}
-     onClick={()=>setExpanded(open?expanded.filter(n=>n!==title):[...expanded,title])}>
+    {!drinks&&<h3><button id={'heading-'+i} data-menu-heading={title} aria-expanded={open} aria-controls={'course-'+i}
+     onClick={()=>setExpanded(current=>current.includes(title)?current.filter(n=>n!==title):[...current,title])}>
      {signature?<span>Signature <em>Selections</em></span>:title}<ArrowDown size={23} aria-hidden="true"/>
     </button></h3>}
     {intros[title]&&<p className="course-intro">{intros[title]}</p>}
@@ -141,6 +203,8 @@ export default function Dining({drinks=false}){
    </section>
    </React.Fragment>
   })}
+   </div>
+  </div>
   <p className="caption">{disclaimer}</p>
   {dish&&<Details item={dish} close={()=>select(null)}/>}
  </section>

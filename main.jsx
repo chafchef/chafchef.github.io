@@ -16,7 +16,27 @@ const photo=id=>'./'+id+'.webp'
 function Hero(){
  const [index,set]=useState(0)
  const [id,title]=menu[slides[index]]
- return <section className="hero">
+ const hero=useRef(null)
+ useEffect(()=>{
+  const el=hero.current
+  const motion=window.matchMedia('(min-width:1100px) and (prefers-reduced-motion:no-preference)')
+  let frame=0
+  function update(){
+   frame=0
+   if(!motion.matches){el.style.removeProperty('--hero-scale');el.style.removeProperty('--hero-shift');return}
+   const rect=el.getBoundingClientRect()
+   const progress=Math.max(0,Math.min(1,-rect.top/Math.max(rect.height,1)))
+   el.style.setProperty('--hero-scale',String(1+progress*.14))
+   el.style.setProperty('--hero-shift',`${progress*rect.height*.04}px`)
+  }
+  function request(){if(!frame)frame=requestAnimationFrame(update)}
+  window.addEventListener('scroll',request,{passive:true})
+  window.addEventListener('resize',request)
+  motion.addEventListener('change',request)
+  request()
+  return ()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',request);window.removeEventListener('resize',request);motion.removeEventListener('change',request)}
+ },[])
+ return <section className="hero" ref={hero}>
   <img key={id} src={photo(id)} alt={title}/>
   <div className="intro">
    <small>Nashville, TN &nbsp; / &nbsp; Est. 2024</small>
@@ -24,7 +44,7 @@ function Hero(){
    <p>A highly exclusive dining experience.<br/>Dinner is served on an irregular basis.</p>
    <a className="pill" href="#experiences">Explore experiences <ArrowDown size={18}/></a>
   </div>
-  <div className="controls"><span aria-live="polite">0{index+1} &nbsp; / &nbsp; 04　 {title}</span>
+  <div className="controls"><span aria-live="polite">{title}</span>
    {[-1,1].map(step=><button key={step} aria-label={step<0?'Previous dish':'Next dish'} onClick={()=>set((index+4+step)%4)}>{step<0?<ArrowLeft/>:<ArrowRight/>}</button>)}
   </div>
  </section>
@@ -39,21 +59,16 @@ function Chefs(){
  }
  return <>
   <section className="mast">
-   <small>Chaf Chef　 /　 The team issue</small>
    <h1>Our <i>Chefs</i></h1>
-   <div className="jump">
-    {chefs.map(chef=><a key={chef.id} href={'#chefs/'+profileLinkName(chef)}>{profileLinkName(chef)} <ArrowDown size={15}/></a>)}
-    <a href="#chefs/collaborators">Distinguished Collaborators <ArrowDown size={15}/></a>
-   </div>
+   <a className="line collaborators-link" href="#chefs/collaborators">Distinguished Collaborators <ArrowDown size={15}/></a>
   </section>
-  {chefs.map((chef,i)=>{
+  {chefs.map(chef=>{
    const {id,name,role,bio}=chef
    const first=profileLinkName(chef)
    const cover=photo(first)
    return <section className="profile" id={'chefs/'+first} key={name}>
     <button className="cover" onClick={()=>show(cover,name+' magazine cover')} aria-label={'Enlarge '+first+' cover'}><img src={cover} alt={name+' magazine cover'}/></button>
     <div>
-     <small>Profile　0{i+1} / 04</small>
      <h2>{name}</h2>
      <strong>{role}</strong>
      <p>{bio}</p>
