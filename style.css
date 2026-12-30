@@ -230,20 +230,33 @@ footer{flex-direction:column;text-align:center}
 @media(min-width:1100px){
  #experiences.food-menu{padding-inline:clamp(32px,4.2vw,72px)}
  #experiences .menu-layout.has-rail{
-  display:grid;grid-template-columns:clamp(148px,12.5vw,188px) minmax(0,1fr);
+  display:grid;grid-template-columns:52px minmax(0,1fr);
   align-items:start;gap:clamp(26px,3vw,48px)
  }
  #experiences .menu-courses{min-width:0}
  .category-rail{
-  display:flex;flex-direction:column;align-items:stretch;position:sticky;top:24px;
-  max-height:calc(100vh - 48px);overflow:auto;padding:6px 12px 16px 0;
-  border-right:1px solid #09233b28;align-self:start
+  display:block;position:sticky;top:24px;align-self:start;min-width:0;z-index:3
  }
- .category-rail p{font:14px 'DM Sans',sans-serif;color:#465965;margin:0 0 18px}
+ /* Expand over the menu, rather than resizing or rearranging its three columns. */
+ .category-rail-panel{
+  width:52px;max-height:calc(100vh - 48px);overflow-x:hidden;overflow-y:auto;
+  scrollbar-width:thin;padding-block:6px;background:var(--paper);
+  border-right:1px solid #09233b28;
+ }
  .category-rail button{
-  position:relative;display:block;text-align:left;padding:10px 5px 10px 12px;
-  line-height:1.35;font-size:14px;color:#465965;overflow-wrap:anywhere
+  position:relative;display:flex;align-items:center;width:100%;min-height:44px;
+  padding:0 14px 0 0;text-align:left;white-space:nowrap;
+  font-size:14px;line-height:1.35;color:#465965
  }
+ .category-number{
+  flex:0 0 51px;text-align:center;font-variant-numeric:tabular-nums;
+  letter-spacing:.04em
+ }
+ .category-name{opacity:0;transform:translateX(-8px)}
+ .category-rail:focus-within .category-rail-panel{
+  width:232px;box-shadow:10px 6px 25px #09233b16;border-color:#09233b20
+ }
+ .category-rail:focus-within .category-name{opacity:1;transform:none}
  .category-rail button::before{
   content:'';position:absolute;left:0;top:8px;bottom:8px;width:2px;
   background:#86502c;transform:scaleY(0);transform-origin:center;opacity:0
@@ -267,6 +280,9 @@ footer{flex-direction:column;text-align:center}
 }
 
 @media(min-width:1100px) and (prefers-reduced-motion:no-preference){
+ .category-rail-panel{transition:width .34s cubic-bezier(.22,.75,.33,1),box-shadow .25s ease,border-color .25s ease}
+ .category-name{transition:opacity .18s ease,transform .26s cubic-bezier(.22,.75,.33,1)}
+ .category-rail:focus-within .category-name{transition-delay:.08s}
  .category-rail button{transition:color .24s ease}
  .category-rail button::before{transition:transform .28s ease,opacity .24s ease}
  .hero img{animation:hero-image-appear .65s ease both;will-change:transform}
@@ -281,3 +297,19 @@ footer{flex-direction:column;text-align:center}
 @keyframes hero-image-appear{from{opacity:.4}to{opacity:1}}
 @keyframes menu-card-reveal{from{opacity:.35;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
 @keyframes dish-image-appear{from{opacity:.55}to{opacity:1}}
+
+/* Pointer expansion is desktop-only; focus provides equivalent keyboard access. */
+@media(min-width:1100px) and (any-hover:hover){
+ .category-rail:hover .category-rail-panel{
+  width:232px;box-shadow:10px 6px 25px #09233b16;border-color:#09233b20
+ }
+ .category-rail:hover .category-name{opacity:1;transform:none}
+}
+@media(min-width:1100px) and (any-hover:hover) and (prefers-reduced-motion:no-preference){
+ .category-rail:hover .category-name{transition-delay:.08s}
+}
+@media(min-width:1100px) and (any-hover:none){
+ #experiences .menu-layout.has-rail{grid-template-columns:232px minmax(0,1fr)}
+ .category-rail-panel{width:232px}
+ .category-name{opacity:1;transform:none}
+}
